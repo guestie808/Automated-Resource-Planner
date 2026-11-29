@@ -1,0 +1,29 @@
+session format:
+
+V1:
+
+*-Title-*
+-Staff-
+-Activity Type
+-Day-
+-XX:XX - XX:XX-
+-Location-
+
+
+V2:
+
+
+*-Title-*
+-Activity Type
+-Day- | -XX:XX - XX:XX-
+-Location-
+
+-Staff-
+
+
+
+Session screen ideas:
+
+- Previous sessions tab (autohidden)
+- Markers for sessions already assigned
+- Include week number from CSV?
