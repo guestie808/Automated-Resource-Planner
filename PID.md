@@ -28,6 +28,7 @@
 | v0.20 | 15/11/26 | 2.2 Completed | Morgan |
 | v0.21 | 15/11/26 | 2.3 Tidied up | Will |
 | v0.22 | 29/11/26 | Late Stage Rough Design  | Kyran |
+| v0.23 | 29/11/26 | Notes on 3.4 & 3.5 | Kyran |
 
 
 ## Document Particulars
@@ -236,9 +237,11 @@ In conclusion after considering and looking at the different options. Option 4 a
 
 ### 3.4 Assumptions
 *What assumptions have been made during the planning of the project?* 
+A major assumption that's been made when coming up with the design of our application is that we can create a dummy azure cloud system that'll cooperate with our application as planned. This involves creating fake technician accounts with timetables that we can populate and update using our application. There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present*
 
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
+Assigning technicians to adjacent rooms 
 
 ### 3.6 Dependencies
 *What are the main interdependencies between project deliverables?*
