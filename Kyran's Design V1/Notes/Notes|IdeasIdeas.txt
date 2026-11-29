@@ -27,3 +27,12 @@ Session screen ideas:
 - Previous sessions tab (autohidden)
 - Markers for sessions already assigned
 - Include week number from CSV?
+
+Lightbox popup ideas:
+- Include HOST_KEY and Activity text {UZWK9E-30-1 Oct 26 S4_oc/01 <16>}
+
+Main Menu:
+- Grouping options (By Activity or By Staff)
+
+Overall:
+Accessibility?
