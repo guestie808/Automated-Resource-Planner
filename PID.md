@@ -14,7 +14,7 @@
 ## Document Control
 | Version | Issued | Details of Change | Author |
 | --- | --- | --- | --- |
-| v0.1 | 23/10/26 | 1.1-1.3 draft | Tyler |
+| v0.10 | 23/10/26 | 1.1-1.3 draft | Tyler |
 | v0.11 | 26/10/26 | Initial interview questions written | Tyler, Kyran, Will, Morgan |
 | v0.12 | 27/10/26 | Mock up designs created for interview | Tyler, Kyran, Will, Morgan, Connor |
 | v0.13 | 28/10/26 | Initial meeting with client | Tyler, Kyran, Morgan, Connor |
@@ -30,6 +30,8 @@
 | v0.22 | 29/11/26 | Late Stage Rough Design  | Kyran |
 | v0.23 | 29/11/26 | Notes on 3.4 & 3.5 | Kyran |
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
+| v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
+
 
 
 ## Document Particulars
@@ -156,56 +158,37 @@ Option 1 is to continue using the existing manual process where the staff will i
 option 2 would be to develop a spreadsheet based application using Microsoft excel. This could include several worksheets for teaching sessions, room availability and technician availability.
 this would have features such as dropdown lists, conditional formatting and formulas would help staff organise information more consistently and identify scheduling conflicts. For example, conditional formatting would highlight sessions where a room or technician has already been allocated. The advantage of this is that Microsoft excel is already widely used and is an inexpensive solution. It would bring more structure into the process compared to the manual approach. However, this would still rely heavily on manually entering information, checking the availability and manually allocating resources. However some tasks can be simplified using formulae and automation. But it would be difficult difficult to complete the automation that is required by the brief. There can also be limitations when multiple members of staff need access to the sheet and all of them are updating information at the same time. The spreadsheet application could provide a useful straight away improvement but would not fully resolve the issue.
 
-option 3 would be to use a different calendar based application. During the initial design stage, there are multiple different approaches to presenting and managing the schedule that we considered. These included weekly and monthly calendar layouts. A weekly calendar would provide a more detailed way of practical teaching sessions, this would prove useful for to identify which rooms, technicians and equipment are being used on particular days. This would be useful to identify busy periods, resource planning requirements in advance and understanding the distribution of practical's throughout the week. Alternatively, a monthly  calendar could provide a broader overview of teaching sessions coming up. This would be useful for once again identifying busy periods, resource planning and understanding the distributions of practical sessions throughout a month.
+Option 3 would be to use a different calendar based application. During the initial design stage, there are multiple different approaches to presenting and managing the schedule that we considered. These included weekly and monthly calendar layouts. A weekly calendar would provide a more detailed way of practical teaching sessions, this would prove useful for to identify which rooms, technicians and equipment are being used on particular days. This would be useful to identify busy periods, resource planning requirements in advance and understanding the distribution of practical's throughout the week. Alternatively, a monthly  calendar could provide a broader overview of teaching sessions coming up. This would be useful for once again identifying busy periods, resource planning and understanding the distributions of practical sessions throughout a month.
 Rather than these being separate systems, they would both be incorporated into one application with different views. This would allow staff to swap between weekly and monthly depending on their requirements.
 
 Option 4 is to develop a fully automated resource planning system (ARP),  this would directly address the requirements outlined in the project brief and our client meeting.  This system would import the timetable csv and automatically process the teaching sessions which it would compare the requirements of each section against availability of rooms, equipment and technicians before allocating necessary resources, any interventions will be sent to the relevant staff for them to sort out. This would then be sent by email to the technicians, students and course staff with an invite which will put these on the calendars for said people. A really important advantage of this approach is that it addresses the problems with the current approach by reducing manual intervention and it would help prevent double bookings, improve resource utilisation and provide a more consistent scheduling process. This application could also use the calendar layouts mentioned in option 3 allowing users to view the schedule in different formats.
-
-Business analysis
-
-options appraisal involves identifying and comparing solutions against the requirements and objectives of a project. This approach would be used to consider the advantages, disadvantages and suitability of each option. For this project the evaluation criteria include: the level of automation provided, the amount of manual work required from staff, the ability to identify and prevent resource conflicts, integration with microsoft Outlook, development complexity and cost and the ease of staff and stakeholders.
-
-Stakeholder analysis is relevant because the proposed system would affect staff, technician and students. Each group has different requirements, for example staff need an efficient  way to allocate resources, technicians need accurate information about their assigned sessions and students need reliable calendar appointments containing the correct session details. Considering a stakeholder analysis helps ensure that the solution that is chosen will address the needs of the people who will interact with the system rather than taking more of a hold on its functionality. 
-
-Process modelling would be used to understand the existing process and identify improvements by looking at the current workload it makes it possible to identify tasks that are repetitive and time consuming and venerable to human error. The existing process will be compared with a automated process to demonstrate how importing timetable information, checking resource availability, allocating resources and generating appointments could be handled more efficiently. 
-
-In conclusion after considering and looking at the different options. Option 4 appears to be the best approach for making sure that the requirements of the project are met. However it would require more development effort at the start. The automated resource planner system would provide the best opportunity to reduce manual scheduling tasks and improve the output of rooms equipment and technitions.
 
 ### 2.3 Benefits, Costs and Constraints
 #### Benefits
 - Software will greatly reduce the workload on the admin as most will be done automatically. (admin will still be able to use manual intervention where necessary, this intervention won't be nearly the work they would have to commit to before)
 - May reduce the likelihood of a double-booking/conflict through implemented features
-- Improved efficiency for the staff and students
-  * If there happened to be an unexpected reason why the current timetable doesn't work, creating a new one wont take long or stress the course leaders out
-    --- How so? ^
+- If there happened to be an unexpected reason why the current timetable doesn't work, creating a new one wont take long or stress the course leaders out
 - Easier management of multiple teaching sessions
-  -- Why? ^
-- Adaptable architecture to allow for future developments of other courses
+- Scalable architecture to allow for future expansion into other courses
 
 #### Costs
-- Computer hardware requirements
-- Any licences used in the making of the project
+- ?
 
 #### Constraints
-- The project itself is constrained by the available time for development
-  * This aspect is dictated by group team effort/allocation and the consistency of the communication from the client
-
-TO DISCUSS:
-- Requirements established by client and the project itself
-  * Implimentation of new features which the client may want to add later on down the line of production
-  * Unseen issues regarding the implimentation of the code
-  * A sudden lack of communication could lead to certain aspects not getting the time and work the deserve
-- Time spent making user guides, documentation and demonstrations
-
-- Temporary reduction in productivity while staff become familiar with the system
-- Time required for designing, devolping, testing, debugging, maintenance and updates of the software
-- Time required to train staff to use the software
-- Time spent setting up required databases
+- Time required for designing, developing, testing, debugging, maintenance and updates of the software
+- Time spent making user guides, documentation and demonstration
+- Familiarity with programming language and services
+- Financial restrictions prevents us from using paid services
+- Lack of communication from client could lead to certain features not being fine-tuned and not meeting expectations 
 
 ## 3 Project Scope
 *Project scope defines the goals, constraints, workflow management, strategies, tasks and deliverables of the project. Again, while some of this is touched upon in the project definition section, this is a more comprehensive account of all the work to be done in the project.*
 ### 3.1 Scope - Inclusions and Exclusions
 *What is included in the scope of the project? What is excluded from the project?* 
+Inclusions:
+- Automate technician allocation & equipment
+Exclusions:
+- Changes to databases, not allocating rooms
 
 ### 3.2 Deliverables
 *How will the board know that the project has been completed successfully? What products or activities need to be delivered to achieve the project aim and objectives?* 
@@ -213,21 +196,35 @@ TO DISCUSS:
 *Don’t include management deliverables (e.g. PID, report, lessons learned, presentation, Gantt chart), focus on product deliverables. Remember your report must include a section on each deliverable, so don’t add too many.* 
 | Deliverable | Lead | Stage |
 | --- | --- | --- |
-| | | |
+| Intuitive UI | ? | ? |
+| Automated allocation system | ? | ? |
 
 ### 3.3 Risks
 *Identify potential events that may impact the project negatively* 
 
+- Services being used could have support dropped
+- Widening the scope limits time spent developing earlier defined features
+
+
 ### 3.4 Assumptions
 *What assumptions have been made during the planning of the project?* 
-A major assumption that's been made when coming up with the design of our application is that we can create a dummy azure cloud system that'll cooperate with our application as planned. This involves creating fake technician accounts with timetables that we can populate and update using our application. There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present*
+- We can create a dummy azure cloud system that'll cooperate with our application as planned. This involves creating fake technician accounts with timetables that we can populate and update using our application.
+- There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present
+- That all the staff are using Windows
+- The clients have the relevant licences to run the application
+
 
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
-Assigning technicians to adjacent rooms 
+
+- Assigning technicians to multiple/adjacent rooms
+
+(Clarify with supervisor if its regarding our project or the existing solution) 
 
 ### 3.6 Dependencies
 *What are the main interdependencies between project deliverables?*
+- We depend on a detailed CSV providing relevant infomation to base our code around
+- 
 
 ## 4 Communications and Stakeholders
 *List the channels of communication the project will be using, what they will be used for and who the intended audience will be.  List the people who will be affected by the work and/or benefits of the project. List anyone else who needs to be kept informed about aspects of the work.*
