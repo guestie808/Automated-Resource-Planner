@@ -29,6 +29,7 @@
 | v0.21 | 15/11/26 | 2.3 Tidied up | Will |
 | v0.22 | 29/11/26 | Late Stage Rough Design  | Kyran |
 | v0.23 | 29/11/26 | Notes on 3.4 & 3.5 | Kyran |
+| v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
 
 
 ## Document Particulars
@@ -100,14 +101,12 @@ The system should also prioritise ease of use, providing a clear and straightfor
 Finally the project may include a system to avoid, scheduling conflicts, like rooms being double booked, not having the right equipment or a technician not being able to set up the equipment due to being spread across too many sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system 
 
 ### 1.2 Aims & Objectives
-*Define the goals, long-term outcomes, and the objectives, short-term outcomes, of the project. Make sure objectives are SMART and link back to the purpose.*
-
-Long Term aims/goals:
+Long Term Aims:
 - To develop a fully functional & autonomous windows application capable of assigning vacant rooms and appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
 - To implement direct integration for Microsoft azure systems. Allowing the automation of updates to student, technician and room timetables directly, further decreasing the manual intervention required.
 - To design the software with expansion in mind to allow adaptations in the future to support more departments across the university.
 
-Short Term
+Short Term Objectives:
   - To create various draft designs to work out an appropriate Windows UI that'll be extremely user-friendly. Interviews with the client will be held to work out usability and efficiency.
   - Developing a system that'll read CSV's with little to no error, using black & white box testing, extracting and sorting all the information regarding students, class dates and requirements.
   - Coding an early build that could test the systems output using .ICS files , creating invites that will prove output functionality.
@@ -134,7 +133,6 @@ Each member of the team will have their own specific roles for this project (Pro
 - System should receive atleast a 75% satisfaction rate compared to previous system
 
 ## 2 Business Case
-*The business case is the document that justifies the project. It’s similar to what’s discussed in the project definition but goes into greater detail.* 
 ### 2.1 Background
 The Current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then have to allocate suitable rooms, equipment and technicians for each session one at a time. Finally distributing the sessions and their information to students and staff. This process is not very efficient due to the amount of manual effort and time needed to set up these sessions, especially as there are multiple everyday spread across the different courses.
 
@@ -148,20 +146,7 @@ This also leads to the possibility of scheduling and user errors, things like ro
 - Threats: What could prevent improvements from succeeding?
 - Please then talk about why you used your method of business analysis
 
-#### Questions for 2.1
-- ask our tutor which she would prefer and if she would be happy with us using SWOT*
-- Ask what opinions are on what we've got and what can be improved
-- does she want a paragraph in this about what the new system aims to do 
-
 ### 2.2 Options Considered
-Option 1 -Continue using existing manual process (Talk about how it would be a familiar system, but would not address the problem of this brief)
-
-Option 2 - Use a spreadsheet based application (talk how it could be more structured but still require manual effort)
-
-Option 3 - Looking at our rough designs talk about how we have considered different approaches of design, like using a weekly calendar, a monthly one etc
-
-Other options that we can think of to add to this will help
-
 *Include one or more relevant Business Analysis techniques from IT Practice: Skills, Models, and Methods.* 
 
 There are several possible solutions that can be considered to address the manual process of scheduling practical teaching sessions. Each option is evaluated based on its ability to reduce the manual load, improve the resource allocation, reducing or nullifying scheduling conflicts and to make a prototype and integrate it with the university's existing systems.
@@ -176,7 +161,7 @@ Rather than these being separate systems, they would both be incorporated into o
 
 Option 4 is to develop a fully automated resource planning system (ARP),  this would directly address the requirements outlined in the project brief and our client meeting.  This system would import the timetable csv and automatically process the teaching sessions which it would compare the requirements of each section against availability of rooms, equipment and technicians before allocating necessary resources, any interventions will be sent to the relevant staff for them to sort out. This would then be sent by email to the technicians, students and course staff with an invite which will put these on the calendars for said people. A really important advantage of this approach is that it addresses the problems with the current approach by reducing manual intervention and it would help prevent double bookings, improve resource utilisation and provide a more consistent scheduling process. This application could also use the calendar layouts mentioned in option 3 allowing users to view the schedule in different formats.
 
-Business analysis 
+Business analysis
 
 options appraisal involves identifying and comparing solutions against the requirements and objectives of a project. This approach would be used to consider the advantages, disadvantages and suitability of each option. For this project the evaluation criteria include: the level of automation provided, the amount of manual work required from staff, the ability to identify and prevent resource conflicts, integration with microsoft Outlook, development complexity and cost and the ease of staff and stakeholders.
 
@@ -184,28 +169,28 @@ Stakeholder analysis is relevant because the proposed system would affect staff,
 
 Process modelling would be used to understand the existing process and identify improvements by looking at the current workload it makes it possible to identify tasks that are repetitive and time consuming and venerable to human error. The existing process will be compared with a automated process to demonstrate how importing timetable information, checking resource availability, allocating resources and generating appointments could be handled more efficiently. 
 
-In conclusion after considering and looking at the different options. Option 4 appears to be the best approach for making sure that the requirements of the project are met. However it would require more development effort at the start. The automated resource planner system would provide the best opportunity to reduce manual scheduling tasks and improve the output of rooms equipment and technitions.  
-
+In conclusion after considering and looking at the different options. Option 4 appears to be the best approach for making sure that the requirements of the project are met. However it would require more development effort at the start. The automated resource planner system would provide the best opportunity to reduce manual scheduling tasks and improve the output of rooms equipment and technitions.
 
 ### 2.3 Benefits, Costs and Constraints
-
 #### Benefits
-- The software will greatly reduce the workload on the admin. Tasks like these which can be done with automation will always save time in the long run
-  * The admin will still be able to use manual intervention where necessary, this intervention won't be nearly the work they would have to commit to before
-- One of the major benefits of using an algorithm to make a timetable rather than doing it by hand, is it can reduce the likelihood of a double-booking/conflict. We aim with this project to improve the scheduling efficiency of the timetable system
+- Software will greatly reduce the workload on the admin as most will be done automatically. (admin will still be able to use manual intervention where necessary, this intervention won't be nearly the work they would have to commit to before)
+- May reduce the likelihood of a double-booking/conflict through implemented features
 - Improved efficiency for the staff and students
   * If there happened to be an unexpected reason why the current timetable doesn't work, creating a new one wont take long or stress the course leaders out
+    --- How so? ^
 - Easier management of multiple teaching sessions
-- Potential for future expansions to other courses
-  * Theres no reason why this can't be expanded to fit/crossover with other modules or courses taking the same modules
+  -- Why? ^
+- Adaptable architecture to allow for future developments of other courses
 
 #### Costs
 - Computer hardware requirements
-- Any licences used in the making of the project - TBC!
+- Any licences used in the making of the project
 
 #### Constraints
 - The project itself is constrained by the available time for development
   * This aspect is dictated by group team effort/allocation and the consistency of the communication from the client
+
+TO DISCUSS:
 - Requirements established by client and the project itself
   * Implimentation of new features which the client may want to add later on down the line of production
   * Unseen issues regarding the implimentation of the code
@@ -216,8 +201,6 @@ In conclusion after considering and looking at the different options. Option 4 a
 - Time required for designing, devolping, testing, debugging, maintenance and updates of the software
 - Time required to train staff to use the software
 - Time spent setting up required databases
-
-
 
 ## 3 Project Scope
 *Project scope defines the goals, constraints, workflow management, strategies, tasks and deliverables of the project. Again, while some of this is touched upon in the project definition section, this is a more comprehensive account of all the work to be done in the project.*
