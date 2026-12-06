@@ -31,7 +31,7 @@
 | v0.23 | 29/11/26 | Notes on 3.4 & 3.5 | Kyran |
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
 | v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
-
+| v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
 
 
 ## Document Particulars
@@ -184,11 +184,25 @@ Option 4 is to develop a fully automated resource planning system (ARP),  this w
 ## 3 Project Scope
 *Project scope defines the goals, constraints, workflow management, strategies, tasks and deliverables of the project. Again, while some of this is touched upon in the project definition section, this is a more comprehensive account of all the work to be done in the project.*
 ### 3.1 Scope - Inclusions and Exclusions
-*What is included in the scope of the project? What is excluded from the project?* 
 Inclusions:
-- Automate technician allocation & equipment
+- CSV import
+- Automated technician allocation
+- Automated equipment allocation
+- Supported documentation attachment
+- 10 minute grace period added for equipment setup
+- Microsoft Calendar appointment creation
+- Sending of invitations to:
+    - Staff
+    - Students
+    - Technicians
+- Appointment approval (for technicians to avoid double bookings before they're locked in)
+
 Exclusions:
-- Changes to databases, not allocating rooms
+- Making of changes to pre-existing databases (technicians, equipment, timetables, etc.)
+- Room allocation
+- 3rd-party calendar support
+- Alternative file-type support
+- Monitoring of student attendance
 
 ### 3.2 Deliverables
 *How will the board know that the project has been completed successfully? What products or activities need to be delivered to achieve the project aim and objectives?* 
@@ -229,7 +243,9 @@ Exclusions:
 ## 4 Communications and Stakeholders
 *List the channels of communication the project will be using, what they will be used for and who the intended audience will be.  List the people who will be affected by the work and/or benefits of the project. List anyone else who needs to be kept informed about aspects of the work.*
 ### 4.1 Reporting
-*Detail how project work will be monitored and reported, including how often and to whom.*
+A majority of the monitoring of the project will be done using GitHub's commit logs, as it makes it clear what changes were made, when changes were made, and by whom. Also removes the need to log changes externally, saving time and reducing risk of errors.
+
+Aiming to delegate and complete tasks weekly, having team meetings weekly too to check-up on team progress.
 
 ### 4.2 Project Team Membership and Roles
 *List core team members and their job titles.  Include members of the wider team if helpful.* 
