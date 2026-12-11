@@ -32,6 +32,7 @@
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
 | v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
+| v0.32 | 11/12/26 | 6a draft Completed(will be refined possibly using different tool)| Morgan |
 
 
 ## Document Particulars
