@@ -260,5 +260,5 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 ### Appendix A – Related Documents 
 
 *Here you'll want to create the project schedule, including all tasks, deadlines and milestones, and place them on a timeline (e.g. Gannt chart)*
-
+https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
 ### Appendix B – Glossary 
