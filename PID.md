@@ -32,7 +32,7 @@
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
 | v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
-| v0.32 | 11/12/26 | 6a draft Completed(will be refined possibly using different tool)| Morgan |
+| v0.32 | 11/12/26 | 6a draft Completed(will be refined possibly using different tool),2.2 tidied| Morgan |
 
 
 ## Document Particulars
@@ -158,6 +158,10 @@ Option 1 would be to use a different calendar based application. During the init
 Rather than these being separate systems, they would both be incorporated into one application with different views. This would allow staff to swap between weekly and monthly depending on their requirements.
 
 Option 2 is to develop a fully automated resource planning system (ARP),  this would directly address the requirements outlined in the project brief and our client meeting.  This system would import the timetable csv and automatically process the teaching sessions which it would compare the requirements of each section against availability of rooms, equipment and technicians before allocating necessary resources, any interventions will be sent to the relevant staff for them to sort out. This would then be sent by email to the technicians, students and course staff with an invite which will put these on the calendars for said people. A really important advantage of this approach is that it addresses the problems with the current approach by reducing manual intervention and it would help prevent double bookings, improve resource utilisation and provide a more consistent scheduling process. This application could also use the calendar layouts mentioned in option 3 allowing users to view the schedule in different formats.
+
+Option 2 could potentially  incorporate the weekly and monthly calendar layouts mentioned in option 1. This would allow university staff to review the generated schedules in different formats making it easier to monitor resource availability, identify potential problems and manage changes.
+
+Overall option 2 provides a better solution because it meets all the requirements directly rather than just improving the ease of use.
 
 ### 2.3 Benefits, Costs and Constraints
 #### Benefits
