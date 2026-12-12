@@ -164,6 +164,10 @@ Option 2 could potentially  incorporate the weekly and monthly calendar layouts 
 Overall option 2 provides a better solution because it meets all the requirements directly rather than just improving the ease of use.
 
 ### 2.3 Benefits, Costs and Constraints
+
+We have used the Cost-Benefit Analysis technique in option two as it allows us to classify success using tangible and intangible benefits. ~    completing later - kyran
+
+
 #### Benefits
 - Software will greatly reduce the workload on the admin as most will be done automatically. (admin will still be able to use manual intervention where necessary, this intervention won't be nearly the work they would have to commit to before)
 - May reduce the likelihood of a double-booking/conflict through implemented features
