@@ -185,31 +185,48 @@ The following benefits addresses the weaknesses as per 2.1: The time and effort 
 
 | # | Benefit | Type | When | Measure |
 | --- | --- | --- | --- | --- |
-| 1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of browsing the CSV and creating invites individually using Outlook | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
+| 1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of importing the CSV into outlook and creating invites individually | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
 | 2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
 | 3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
 | 4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
 
-Benefits Dependency Network: 
+##### Benefits Dependency Network: 
 
 Business Objective:
 
 | Enabling Change | Business change | Benefit # |
 | --- | --- | --- |
-| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the CSV and creating invites using Outlook | 1 |
+| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | 1 |
 | Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | 2 |
 | Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | 3 |
 | Design for expansion | Other courses can adopt the system later on | 4 |
 
-#### Costs and Constraints
-- Time required for designing, developing, testing, debugging, maintenance and updates of the software
-- Time spent making user guides, documentation and demonstration
-- Familiarity with programming language and services
-- Financial restrictions prevents us from using paid services
-- Lack of communication from client could lead to certain features not being fine-tuned and not meeting expectations 
+#### Costs
+
+| Cost | Type | Estimate |
+| --- | --- | --- |
+| Development effort (Designing, coding, testing, debugging) | Tangible  (one-off) | ? person-hours |
+| Documentations, user guides and demonstratiion | Tangible (one-off) | ? person-hours |
+| Test data and test environment (Sample CSVs, Dummy Azure accounts) | Tangible (one-off) | ? person-hours |
+| Clients time for interviews & feedback meetings | Tangible (one-off) | 42 person-hours |
+| Hardware and software licences | Tangible (one-off) | £0. We're only using free tools and existing devices. Client is assumed to already have the required licences and dummy azure cloud is free for students |
+
+*Time estimates are based off of the assumption everyone puts in 3 hours a week. 'Person-hours' = hours worked x number of people*
+
+#### Constraints
+**Time**: 
+- the system needs to be thoroughly tested and implemented by the 21/04/2027. This time-span has to cover Designing, coding, testing, debugging, user guides, documentation and the demonstration.
+**Cost and Resources**
+- Financial restrictions forces us to only use free tools and services.
+- The teams overall familiarity with the programming languages & services used limits how quickly we can develop.
+**Software**
+- The application is bound to windows and only creates Microsoft Calendar Appointments.
+- We're only using dummy Azure accounts for technicians have have no practice operating in a real university environment. There is uncertainty in problems that could be faced in real use.
+
 
 ## 3 Project Scope
 *Project scope defines the goals, constraints, workflow management, strategies, tasks and deliverables of the project. Again, while some of this is touched upon in the project definition section, this is a more comprehensive account of all the work to be done in the project.*
+
 ### 3.1 Scope - Inclusions and Exclusions
 Inclusions:
 - CSV import
