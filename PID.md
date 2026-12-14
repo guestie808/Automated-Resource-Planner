@@ -41,32 +41,43 @@
 **Authors (Responsible)**
 
 | Name | Contribution |
-| --- | --- |
-| | |
+| ------------------ | --- |
+| Tyler Guest        | |
+| Morgan Jones       | |
+| Kyran Boyce        | |
+| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>Expansion of the 2.3 draft</li> <li>2.3 tidied</li> <li>3.1-3.6 initial draft</li></ul> |
+| Connor Bond-Webber | |
 
 **Approvers (Accountable)**
 
 | Name | Sign-Off Date |
 | --- | --- |
-| | |
+| Prabashi Wadanamby | |
+| Steve Battle | |
 
 **Support (Supportive)**
 
 | Name | Contribution |
 | --- | --- |
-| | |
+| Prabashi Wadanamby | |
+| Steve Battle | |
 
 **Reviewers (Consulted)**
 
 | Name | Level of Review/ Criteria |
 | --- | --- |
-| | |
+| Prabashi Wadanamby | |
+| Steve Battle | |
 
 **Distribution (Informed)**
 
 | Name | Role |
 | --- | --- |
-| | |
+| Tyler Guest        | |
+| Morgan Jones       | |
+| Kyran Boyce        | |
+| Will Tuffrey       | |
+| Connor Bond-Webber | |
 
 ## Contents
 - [**1 Project Definition**](#1-project-definition)
@@ -175,10 +186,7 @@ We have used the Cost-Benefit Analysis technique in option two as it allows us t
 - Easier management of multiple teaching sessions
 - Scalable architecture to allow for future expansion into other courses
 
-#### Costs
-- ?
-
-#### Constraints
+#### Costs and Constraints
 - Time required for designing, developing, testing, debugging, maintenance and updates of the software
 - Time spent making user guides, documentation and demonstration
 - Familiarity with programming language and services
