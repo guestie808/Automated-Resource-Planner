@@ -48,7 +48,7 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li></li> <li></li> <li></li></ul> |
+| Tyler Guest        | <ul><li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li></ul> |
 | Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
 | Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
 | Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li></ul> |
