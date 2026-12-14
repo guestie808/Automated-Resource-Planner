@@ -33,6 +33,7 @@
 | v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
 | v0.32 | 11/12/26 | 6a draft Completed(will be refined possibly using different tool),2.2 tidied| Morgan |
+| v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
 
 
 ## Document Particulars
@@ -45,7 +46,7 @@
 | Tyler Guest        | |
 | Morgan Jones       | |
 | Kyran Boyce        | |
-| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>Expansion of the 2.3 draft</li> <li>2.3 tidied</li> <li>3.1-3.6 initial draft</li></ul> |
+| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>Expansion of the 2.3 draft</li> <li>2.3 tidied</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li></ul> |
 | Connor Bond-Webber | |
 
 **Approvers (Accountable)**
@@ -148,17 +149,19 @@ Each member of the team will have their own specific roles for this project (Pro
 
 ## 2 Business Case
 ### 2.1 Background
-The Current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then have to allocate suitable rooms, equipment and technicians for each session one at a time. Finally distributing the sessions and their information to students and staff. This process is not very efficient due to the amount of manual effort and time needed to set up these sessions, especially as there are multiple everyday spread across the different courses.
+The Current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then must allocate suitable rooms, equipment and technicians for each session one at a time. When this is complete, the staff making the timetable then distribute the timetabled sessions and their information to relevant students and teaching staff and assistants. There is ample evidence to support the time efficiency of this method is suboptimal, and could be greatly benefited by a new approach.
 
-This also leads to the possibility of scheduling and user errors, things like rooms being double booked, allocation of unsuitable or unavailable equipment.
+Below in the table, you will find a SWOT Analysis of the problem.
 
-#### From Connor For next person 
-- please do Include one or more relevant Business Analysis techniques from IT Practice: Skills, Models, and Methods. At the moment I'm thinking of SWOT analysis in a table or in separate paragraphs to identify 
-- Strengths: What works well in the existing system? 
-- Weaknesses: What problems exist?
-- Opportunities: What could be improved?
-- Threats: What could prevent improvements from succeeding?
-- Please then talk about why you used your method of business analysis
+| SWOT | Analysis |
+| ---- | -------- |
+| Strengths | The largest strength for the current system in place, is the ability to customise the timetable the department puts out. What I mean by that, is that because there isn’t a pre-made algorithm and it’s done by hand, the individual/individuals marking the timetable can move things around physically as they feel like it. <br>What is also good about the current system, is it is being executed by staff who have most likely done this before many a time and know what they want from the finished timetable. |
+| Weaknesses | The process of timetable production is a very time-consuming process. Lots of checks must be made along the way to ensure mistakes are ironed out before they build up and have a chance of entering the final rendition. Human error is the largest factor when it comes to weaknesses in creating timetables at a cohort scale. <br>Some examples of some of the errors which could arise would be rooms being double booked, allocation of unsuitable or unavailable equipment, double booking of teachers, students or assisting staff, and potentially other unforeseen scheduling errors. |
+| Opportunities | Making sure human error is not a factor in creating the final timetable is an unmissable opportunity. Using software to make all the checks which could get missed by a human would save having to spend time redoing the timetable and having to fix an overlap in students and staff on the day. <br>There is also a large return on investment for the time saved from creating the timetable from scratch. If the staff in charge of creating and sending out the timetable just has to spend a short period of time, say 15-20 minutes, opening a piece of software, double checking they like what it has produced them, and then sending it out, this has saved that individual the hours – and potentially weeks in some cases – it would have normally taken. |
+| Threats | Problems my arise if the timetable the program is tasked with completing is mathematically impossible to fit, and where a human could make some substitutions based on intuition and common sense, the computer won’t be able to do that. It is important that while the software will save a great deal of time for the staff involved, it may still require supervision to ensure the correct timetable has been produced. This will, however, still save a great deal of time. |
+
+I thought a SWOT analysis was the right business analysis to use for this example, because it allows the positives from the original system be shown without being drowned out by the proposed alternative. We aren’t fixing a completely broken system, just improving the time efficiency and accuracy with in.
+
 
 ### 2.2 Options Considered
 *Include one or more relevant Business Analysis techniques from IT Practice: Skills, Models, and Methods.* 
