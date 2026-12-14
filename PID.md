@@ -43,11 +43,11 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest        | |
-| Morgan Jones       | |
-| Kyran Boyce        | |
+| Tyler Guest        | <ul><li></li> <li></li> <li></li></ul> |
+| Morgan Jones       | <ul><li></li> <li></li> <li></li></ul> |
+| Kyran Boyce        | <ul><li></li> <li></li> <li></li></ul> |
 | Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>Expansion of the 2.3 draft</li> <li>2.3 tidied</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li></ul> |
-| Connor Bond-Webber | |
+| Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
 **Approvers (Accountable)**
 
