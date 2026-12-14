@@ -36,7 +36,8 @@
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
 | v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
-| v0.40 | 14/12/26 | 3.3, 3.5 & 3.6 | Kyran |
+| v0.40 | 14/12/26 | 3.3 Completed | Kyran |
+| v0.41 | 14/12/26 | 3.5 & 3.6 in progress | Kyran |
 
 
 ## Document Particulars
@@ -46,9 +47,9 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest        | <ul><li></li> <li></li> <li></li></ul> |
-| Morgan Jones       | <ul><li></li> <li></li> <li></li></ul> |
-| Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.1 Completed, 2 Business methods added</li></ul> |
+| Tyler Guest        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li></li> <li></li> <li></li></ul> |
+| Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li></li> <li></li> <li></li></ul> |
+| Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.1 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
 | Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
@@ -193,7 +194,7 @@ The following benefits addresses the weaknesses as per 2.1: The time and effort 
 
 ##### Benefits Dependency Network: 
 
-Business Objective:
+Business Objective: ***NEEDS FILLING***
 
 | Enabling Change | Business change | ID |
 | --- | --- | --- |
@@ -211,7 +212,7 @@ Business Objective:
 | Test data and test environment (Sample CSVs, Dummy Azure accounts) | Tangible (one-off) | ? person-hours |
 | Clients time for interviews & feedback meetings | Tangible (one-off) | 42 person-hours |
 | Hardware and software licences | Tangible (one-off) | £0. We're only using free tools and existing devices. Client is assumed to already have the required licences and dummy azure cloud is free for students |
-
+***'CALCULATE PERSON HOURS AFTER AGREEING 'WORKING WEEKS'^^^^***
 *Time estimates are based off of the assumption everyone puts in 3 hours a week. 'Person-hours' = hours worked x number of people*
 
 #### Constraints
@@ -259,23 +260,21 @@ Exclusions:
 | Automated allocation system | ? | ? |
 
 ### 3.3 Risks
-*Identify potential events that may impact the project negatively* 
-IN PROGRESS - Kyran
+***Completing text here later***
 
 | # | Risk | Probability | Impact | Countermeasure | Owner |
 | --- | --- | --- | --- | --- | --- |
 | R-1 | Services that we use (eg Azure) have their support dropped or require money, breaking features in the ARP | Low | Moderate | Use widely supported services and include a basic ICS output function to add redundancy | Developers |
 | R-2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
 | R-3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers
-| R-4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing| Developers |
-| R-5 | 
-
-- Services being used could have support dropped
-- Widening the scope limits time spent developing earlier defined features
+| R-4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
+| R-5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
+| R-6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
 
 
 ### 3.4 Assumptions
 *What assumptions have been made during the planning of the project?* 
+
 - We can create a dummy azure cloud system that'll cooperate with our application as planned. This involves creating fake technician accounts with timetables that we can populate and update using our application.
 - There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present
 - That all the staff are using Windows
