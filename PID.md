@@ -32,7 +32,7 @@
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
 | v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
-| v0.32 | 11/12/26 | Gantt Chart Draft Completed(will be refined possibly using different tool), 2.2 Tidied| Morgan |
+| v0.32 | 11/12/26 | Gantt Chart Draft Completed (will be refined possibly using different tool), 2.2 Tidied| Morgan |
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
 | v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
@@ -40,7 +40,6 @@
 | v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
 | v0.42 | 14/12/26 | Description added for the gannt chart | Morgan |
 | v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
-
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -80,7 +79,7 @@
 
 | Name | Role |
 | --- | --- |
-|  |  |
+| Hazel Jordan | Client |
 
 ## Contents
 - [**1 Project Definition**](#1-project-definition)
@@ -239,6 +238,7 @@ Inclusions:
     - Students
     - Technicians
 - Appointment approval (for technicians to avoid double bookings before they're locked in)
+- Scalable architecture for future developments into other courses
 
 Exclusions:
 - Making of changes to pre-existing databases (technicians, equipment, timetables, etc.)
@@ -253,8 +253,9 @@ Exclusions:
 *Don’t include management deliverables (e.g. PID, report, lessons learned, presentation, Gantt chart), focus on product deliverables. Remember your report must include a section on each deliverable, so don’t add too many.* 
 | Deliverable | Lead | Stage |
 | --- | --- | --- |
-| Intuitive UI | ? | ? |
-| Automated allocation system | ? | ? |
+| CSV importing | | |
+| Intuitive UI | | |
+| Automated allocation system | | |
 
 ### 3.3 Risks
 ***Completing text here later***
@@ -278,7 +279,6 @@ IN PROGRESS - Kyran
 - That all the staff are using Windows
 - The clients have the relevant licences to run the application
 
-
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
 
@@ -292,8 +292,7 @@ IN PROGRESS - Kyran
 
 ### 3.6 Dependencies
 *What are the main interdependencies between project deliverables?*
-
-- We depend on a detailed CSV providing relevant infomation to base our code around
+- A detailed CSV providing relevant infomation to base our code around
 - 
 
 ## 4 Communications and Stakeholders
@@ -310,7 +309,7 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 | Tyler Guest | Project Manager, Developer |
 | Morgan Jones | Developer |
 | Kyran Boyce | UI Designer, Developer |
-| Will Tuffrey | Developer |
+| Will Tuffrey | Lead Developer |
 | Connor Bond-Webber | Developer |
 
 ## 5 Conclusion
@@ -327,7 +326,6 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 ![image](mdFileImages/ganttChart.png)
 
 The gannt chart shows the development timeline for the Automated Resource planning system. The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation, technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
-
 
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
 
