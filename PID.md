@@ -35,6 +35,7 @@
 | v0.32 | 11/12/26 | 6a draft Completed(will be refined possibly using different tool),2.2 tidied| Morgan |
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
 | v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
+| v0.34 | 14/12/26 | 4.2 Completed | Will |
 
 
 ## Document Particulars
@@ -47,7 +48,7 @@
 | Tyler Guest        | <ul><li></li> <li></li> <li></li></ul> |
 | Morgan Jones       | <ul><li></li> <li></li> <li></li></ul> |
 | Kyran Boyce        | <ul><li></li> <li></li> <li></li></ul> |
-| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li></ul> |
+| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
 **Approvers (Accountable)**
@@ -75,11 +76,7 @@
 
 | Name | Role |
 | --- | --- |
-| Tyler Guest        | |
-| Morgan Jones       | |
-| Kyran Boyce        | |
-| Will Tuffrey       | |
-| Connor Bond-Webber | |
+|  |  |
 
 ## Contents
 - [**1 Project Definition**](#1-project-definition)
@@ -150,7 +147,7 @@ Each member of the team will have their own specific roles for this project (Pro
 
 ## 2 Business Case
 ### 2.1 Background
-The Current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then must allocate suitable rooms, equipment and technicians for each session one at a time. When this is complete, the staff making the timetable then distribute the timetabled sessions and their information to relevant students and teaching staff and assistants. There is ample evidence to support the time efficiency of this method is suboptimal, and could be greatly benefited by a new approach.
+The Current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then must allocate equipment and technicians for each session one at a time. When this is complete, the staff making the timetable then distribute the timetabled sessions and their information to relevant students and teaching staff and assistants. There is ample evidence to support the time efficiency of this method is suboptimal and could be greatly benefited by a new approach.
 
 Below in the table, you will find a SWOT Analysis of the problem.
 
@@ -278,10 +275,14 @@ A majority of the monitoring of the project will be done using GitHub's commit l
 Aiming to delegate and complete tasks weekly, having team meetings weekly too to check-up on team progress.
 
 ### 4.2 Project Team Membership and Roles
-*List core team members and their job titles.  Include members of the wider team if helpful.* 
+
 | Name | Role |
 | --- | --- |
-| | |
+| Tyler Guest | Project Manager, Developer |
+| Morgan Jones | Developer |
+| Kyran Boyce | Developer |
+| Will Tuffrey | Developer |
+| Connor Bond-Webber | Developer |
 
 ## 5 Conclusion
 *Include early reflection on progress so far.* 
@@ -295,4 +296,5 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 
 
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
+
 ### Appendix B – Glossary 
