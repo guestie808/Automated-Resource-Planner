@@ -32,13 +32,14 @@
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
 | v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
-| v0.32 | 11/12/26 | 6a draft Completed(will be refined possibly using different tool),2.2 tidied| Morgan |
+| v0.32 | 11/12/26 | Gantt Chart Draft Completed(will be refined possibly using different tool), 2.2 Tidied| Morgan |
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
 | v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
 | v0.40 | 14/12/26 | 3.3 Completed | Kyran |
 | v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
-| v0.42 | 14/12/26 | description added for the gannt chart | Morgan |
+| v0.42 | 14/12/26 | Description added for the gannt chart | Morgan |
+| v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
 
 
 ## Document Particulars
@@ -48,7 +49,7 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest        | <ul><li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li></ul> |
+| Tyler Guest        | <ul><li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li></ul> |
 | Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
 | Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
 | Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li></ul> |
@@ -105,12 +106,12 @@
 - [**6 Appendices**](#6-appendices)
 
 ## 1 Project Definition
-### 1.1 Purpose *
+### 1.1 Purpose
 The purpose of this project is to develop an automated resource planner to improve and replace the current manual process of scheduling practical sessions. The new system will aim to reduce time and effort required for staff to organise sessions by automating the allocation of equipment and technicians using timetable data imported from CSV files.
 
 This new system will check the timetable data and match each practical session with the needed resources that is also based on availability, for example allocating the appropriate technician needed for the room as well as the auto-fill/sugguestions of eqiptment required and passing of additional infomation.
 
-Another key feature is a way of managing and distributing any updates or relevant information to the technician, equipment and room calendars. *NEEDS REVIEWING*
+Another key feature is a way of managing and distributing any updates or relevant information to the technician, equipment and room calendars, such as technician availability.
 
 The system should also prioritise ease of use, providing a clear and straightforward interface that allows staff to import timetables, review generated schedules and manage resource allocations in a simple and accessible way for all staff members.
 
@@ -136,17 +137,17 @@ Regular and frequent communication with the client is vital to gain feedback on 
 Each member of the team will have their own specific roles for this project (Project Manager etc, for example). On top of this, the work for the project will by default be split for everyone to do as a collective. How much of this will depend on what other role specific tasks each person is undergoing at the time.
 
 ### 1.4 Success Criteria
-- 100% of valid CSV files to be recognised and processed
-- 100% of invalid CSV files to be handled with a suitable error
+- 100% of valid CSV files to be recognised and processed to be used as input for the system
+- 100% of invalid CSV files to be handled with a suitable error so that invalid file types are handled correctly, and the user understands the reason for the error
 - 75% of equipment, and technicians to be assigned automatically, without human intervention
-- 100% of overlapping schedules to be brought to attention of the user to be amended
-- 100% of technician allocation to be within the defined vicinity rules
-- 100% of exported schedules to appear in Outlook Events to be sent of to necessary recipients
+- 100% of overlapping schedules to be brought to attention of the user to be amended before they are confirmed and sent as invites to staff, students, technicians, etc.
+- 100% of technician allocation to be within the defined vicinity rules, following the client's requirements as technicians can't be everywhere at once
+- 100% of exported schedules to appear in Outlook Events to be sent of to necessary recipients, defined in the client's requirements
 - 100% of exported events to contain all required information/ supporting documentation
 - Reduce schedule processing time by atleast 50%
 - System to be fully tested, evaluated, and implemented by 21st April 2027
 - System should be suitable to be adapted to additional courses in the future
-- System should receive atleast a 75% satisfaction rate compared to previous system
+- System should receive at least a 75% satisfaction rate compared to previous system, giving us a measurable indicator of the success of the project
 
 ## 2 Business Case
 ### 2.1 Background
@@ -163,10 +164,7 @@ Below in the table, you will find a SWOT Analysis of the problem.
 
 I thought a SWOT analysis was the right business analysis to use for this example, because it allows the positives from the original system be shown without being drowned out by the proposed alternative. We aren’t fixing a completely broken system, just improving the time efficiency and accuracy with in.
 
-
 ### 2.2 Options Considered
-*Include one or more relevant Business Analysis techniques from IT Practice: Skills, Models, and Methods.* 
-
 There are several possible solutions that can be considered to address the manual process of scheduling practical teaching sessions. Each option is evaluated based on its ability to reduce the manual load, improve the resource allocation, reducing or nullifying scheduling conflicts and to make a prototype and integrate it with the university's existing systems.
 
 Option 1 would be to use a different calendar based application. During the initial design stage, there are multiple different approaches to presenting and managing the schedule that we considered. These included weekly and monthly calendar layouts. A weekly calendar would provide a more detailed way of practical teaching sessions, this would prove useful for to identify which rooms, technicians and equipment are being used on particular days. This would be useful to identify busy periods, resource planning requirements in advance and understanding the distribution of practical's throughout the week. Alternatively, a monthly  calendar could provide a broader overview of teaching sessions coming up. This would be useful for once again identifying busy periods, resource planning and understanding the distributions of practical sessions throughout a month.
@@ -179,9 +177,7 @@ Option 2 could potentially  incorporate the weekly and monthly calendar layouts 
 Overall option 2 provides a better solution because it meets all the requirements directly rather than just improving the ease of use.
 
 ### 2.3 Benefits, Costs and Constraints
-
 We have used two business analysis techniques here, the Cost-Benefit Analysis supported by a Benefits Dependency Network, applying them to our second option (2.2). We've went with this as it prevents us from claiming benefits we're possibly not responsible for by classifying each benefit as tangible or intangible. The Benefits Dependency Network is used to map each benefit to our business objective and the action taken to achieve that.
-
 
 #### Benefits
 The following benefits addresses the weaknesses as per 2.1: The time and effort taken to manually allocate technicians and equipment, double booking of technicians and possible inefficient use. 
@@ -227,7 +223,6 @@ Business Objective: ***NEEDS FILLING***
 - The application is bound to windows and only creates Microsoft Calendar Appointments.
 - We're only using dummy Azure accounts for technicians have have no practice operating in a real university environment. There is uncertainty in problems that could be faced in real use.
 
-
 ## 3 Project Scope
 *Project scope defines the goals, constraints, workflow management, strategies, tasks and deliverables of the project. Again, while some of this is touched upon in the project definition section, this is a more comprehensive account of all the work to be done in the project.*
 
@@ -272,7 +267,6 @@ Exclusions:
 | R-4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
 | R-5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
 | R-6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
-
 
 ### 3.4 Assumptions
 *What assumptions have been made during the planning of the project?* 
@@ -320,7 +314,10 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 | Connor Bond-Webber | Developer |
 
 ## 5 Conclusion
-*Include early reflection on progress so far.* 
+- Changes in brief from initial to current
+- Summarise aims and objectives: what we aim to achieve
+- Potential risks in terms of reaching our desired outcomes
+- Next steps
 
 ## 6 Appendices
 ### Appendix A – Related Documents 
@@ -329,7 +326,7 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 
 ![image](mdFileImages/ganttChart.png)
 
-The gannt chart shows the development timeline for the Automated Resource planning system, The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation, technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
+The gannt chart shows the development timeline for the Automated Resource planning system. The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation, technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
 
 
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
