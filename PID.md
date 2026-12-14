@@ -37,7 +37,7 @@
 | v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
 | v0.40 | 14/12/26 | 3.3 Completed | Kyran |
-| v0.41 | 14/12/26 | 3.5 & 3.6 in progress | Kyran |
+| v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
 
 
 ## Document Particulars
@@ -212,6 +212,7 @@ Business Objective: ***NEEDS FILLING***
 | Test data and test environment (Sample CSVs, Dummy Azure accounts) | Tangible (one-off) | ? person-hours |
 | Clients time for interviews & feedback meetings | Tangible (one-off) | 42 person-hours |
 | Hardware and software licences | Tangible (one-off) | £0. We're only using free tools and existing devices. Client is assumed to already have the required licences and dummy azure cloud is free for students |
+
 ***'CALCULATE PERSON HOURS AFTER AGREEING 'WORKING WEEKS'^^^^***
 *Time estimates are based off of the assumption everyone puts in 3 hours a week. 'Person-hours' = hours worked x number of people*
 
@@ -275,6 +276,8 @@ Exclusions:
 ### 3.4 Assumptions
 *What assumptions have been made during the planning of the project?* 
 
+IN PROGRESS - Kyran
+
 - We can create a dummy azure cloud system that'll cooperate with our application as planned. This involves creating fake technician accounts with timetables that we can populate and update using our application.
 - There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present
 - That all the staff are using Windows
@@ -283,18 +286,17 @@ Exclusions:
 
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
+
 IN PROGRESS - Kyran
 
 | ID | Issue | Effect | Action | Owner |
 | --- | --- | --- | --- | --- |
-| I-1 | Assigning technicians to multiple adjacent rooms is a known coding challange |
+| I-1 | Assigning technicians to multiple adjacent rooms is a known coding challange | If coded incorrectly, allocations break the vicinity rules (1.4) and damage the benefit B2 | Research rooms on campus and study floor plans to ease implementation | Developers | 
 
 - Assigning technicians to multiple/adjacent rooms
 
 ### 3.6 Dependencies
 *What are the main interdependencies between project deliverables?*
-
-IN PROGRESS - Kyran
 
 - We depend on a detailed CSV providing relevant infomation to base our code around
 - 
