@@ -36,6 +36,7 @@
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
 | v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
+| v0.40 | 14/12/26 | 3.3, 3.5 & 3.6 | Kyran |
 
 
 ## Document Particulars
@@ -183,23 +184,23 @@ We have used two business analysis techniques here, the Cost-Benefit Analysis su
 #### Benefits
 The following benefits addresses the weaknesses as per 2.1: The time and effort taken to manually allocate technicians and equipment, double booking of technicians and possible inefficient use. 
 
-| # | Benefit | Type | When | Measure |
+| ID | Benefit | Type | When | Measure |
 | --- | --- | --- | --- | --- |
-| A1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of importing the CSV into outlook and creating invites individually | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
-| A2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
-| A3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
-| A4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
+| B-1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of importing the CSV into outlook and creating invites individually | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
+| B-2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
+| B-3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
+| B-4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
 
 ##### Benefits Dependency Network: 
 
 Business Objective:
 
-| Enabling Change | Business change | Benefit # |
+| Enabling Change | Business change | ID |
 | --- | --- | --- |
-| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | A1 |
-| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | A2 |
-| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | A3 |
-| Design for expansion | Other courses can adopt the system later on | A4 |
+| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | B-1 |
+| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | B-2 |
+| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | B-3 |
+| Design for expansion | Other courses can adopt the system later on | B-4 |
 
 #### Costs
 
@@ -259,6 +260,11 @@ Exclusions:
 
 ### 3.3 Risks
 *Identify potential events that may impact the project negatively* 
+IN PROGRESS - Kyran
+
+| # | Risk | Probability | Impact | Countermeasure | Owner |
+| --- | --- | --- | --- | --- | --- |
+| R-1 | Services that we use (eg Azure) have their support dropped or require money, breaking features in the ARP | Low | Moderate | Use widely supported services and include a basic ICS output function to add redundancy | Developers |
 
 - Services being used could have support dropped
 - Widening the scope limits time spent developing earlier defined features
@@ -274,13 +280,16 @@ Exclusions:
 
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
-
+IN PROGRESS - Kyran
 - Assigning technicians to multiple/adjacent rooms
 
 (Clarify with supervisor if its regarding our project or the existing solution) 
 
 ### 3.6 Dependencies
 *What are the main interdependencies between project deliverables?*
+
+IN PROGRESS - Kyran
+
 - We depend on a detailed CSV providing relevant infomation to base our code around
 - 
 
