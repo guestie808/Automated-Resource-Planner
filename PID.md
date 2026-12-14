@@ -265,6 +265,10 @@ IN PROGRESS - Kyran
 | # | Risk | Probability | Impact | Countermeasure | Owner |
 | --- | --- | --- | --- | --- | --- |
 | R-1 | Services that we use (eg Azure) have their support dropped or require money, breaking features in the ARP | Low | Moderate | Use widely supported services and include a basic ICS output function to add redundancy | Developers |
+| R-2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
+| R-3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers
+| R-4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing| Developers |
+| R-5 | 
 
 - Services being used could have support dropped
 - Widening the scope limits time spent developing earlier defined features
@@ -281,9 +285,12 @@ IN PROGRESS - Kyran
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
 IN PROGRESS - Kyran
-- Assigning technicians to multiple/adjacent rooms
 
-(Clarify with supervisor if its regarding our project or the existing solution) 
+| ID | Issue | Effect | Action | Owner |
+| --- | --- | --- | --- | --- |
+| I-1 | Assigning technicians to multiple adjacent rooms is a known coding challange |
+
+- Assigning technicians to multiple/adjacent rooms
 
 ### 3.6 Dependencies
 *What are the main interdependencies between project deliverables?*
