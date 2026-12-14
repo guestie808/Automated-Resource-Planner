@@ -185,10 +185,10 @@ The following benefits addresses the weaknesses as per 2.1: The time and effort 
 
 | # | Benefit | Type | When | Measure |
 | --- | --- | --- | --- | --- |
-| 1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of importing the CSV into outlook and creating invites individually | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
-| 2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
-| 3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
-| 4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
+| A1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of importing the CSV into outlook and creating invites individually | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
+| A2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
+| A3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
+| A4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
 
 ##### Benefits Dependency Network: 
 
@@ -196,10 +196,10 @@ Business Objective:
 
 | Enabling Change | Business change | Benefit # |
 | --- | --- | --- |
-| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | 1 |
-| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | 2 |
-| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | 3 |
-| Design for expansion | Other courses can adopt the system later on | 4 |
+| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | A1 |
+| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | A2 |
+| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | A3 |
+| Design for expansion | Other courses can adopt the system later on | A4 |
 
 #### Costs
 
