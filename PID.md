@@ -34,6 +34,7 @@
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
 | v0.32 | 11/12/26 | 6a draft Completed(will be refined possibly using different tool),2.2 tidied| Morgan |
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
+| v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
 
 
 ## Document Particulars
@@ -46,7 +47,7 @@
 | Tyler Guest        | <ul><li></li> <li></li> <li></li></ul> |
 | Morgan Jones       | <ul><li></li> <li></li> <li></li></ul> |
 | Kyran Boyce        | <ul><li></li> <li></li> <li></li></ul> |
-| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>Expansion of the 2.3 draft</li> <li>2.3 tidied</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li></ul> |
+| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
 **Approvers (Accountable)**
@@ -104,16 +105,16 @@
 - [**6 Appendices**](#6-appendices)
 
 ## 1 Project Definition
-### 1.1 Purpose
-The purpose of this project is to develop an automated resource planner to improve and replace the current manual process of scheduling practical sessions. The new system will aim to reduce time and effort required for staff to organise sessions by automating the allocation of rooms, equipment and technicians using timetable data imported from CSV files.
+### 1.1 Purpose *
+The purpose of this project is to develop an automated resource planner to improve and replace the current manual process of scheduling practical sessions. The new system will aim to reduce time and effort required for staff to organise sessions by automating the allocation of equipment and technicians using timetable data imported from CSV files.
 
-This new system will check the timetable data and match each practical sessions with the needed resources that is also based on availability, for example allocating the appropriate room based on things like the required equipment for the students and the technician needed for the room.
+This new system will check the timetable data and match each practical session with the needed resources that is also based on availability, for example allocating the appropriate technician needed for the room as well as the auto-fill/sugguestions of eqiptment required and passing of additional infomation.
 
-Another key feature is a way of managing and distributing any updates or relevant information to the students, technician, equipment and room calendars.
+Another key feature is a way of managing and distributing any updates or relevant information to the technician, equipment and room calendars. *NEEDS REVIEWING*
 
 The system should also prioritise ease of use, providing a clear and straightforward interface that allows staff to import timetables, review generated schedules and manage resource allocations in a simple and accessible way for all staff members.
 
-Finally the project may include a system to avoid, scheduling conflicts, like rooms being double booked, not having the right equipment or a technician not being able to set up the equipment due to being spread across too many sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system 
+Finally the project may include a system to avoid, scheduling conflicts, like rooms not having the right equipment or a technician not being able to set up the equipment due to not being given reasonable before and after sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system 
 
 ### 1.2 Aims & Objectives
 Long Term Aims:
@@ -137,9 +138,9 @@ Each member of the team will have their own specific roles for this project (Pro
 ### 1.4 Success Criteria
 - 100% of valid CSV files to be recognised and processed
 - 100% of invalid CSV files to be handled with a suitable error
-- 75% of rooms, equipment, and technicians to be assigned automatically, without human intervention
+- 75% of equipment, and technicians to be assigned automatically, without human intervention
 - 100% of overlapping schedules to be brought to attention of the user to be amended
-- 100% of technician accolation to be within the defined vicinity rules
+- 100% of technician allocation to be within the defined vicinity rules
 - 100% of exported schedules to appear in Outlook Events to be sent of to necessary recipients
 - 100% of exported events to contain all required information/ supporting documentation
 - Reduce schedule processing time by atleast 50%
@@ -179,15 +180,29 @@ Overall option 2 provides a better solution because it meets all the requirement
 
 ### 2.3 Benefits, Costs and Constraints
 
-We have used the Cost-Benefit Analysis technique in option two as it allows us to classify success using tangible and intangible benefits. ~    completing later - kyran
+We have used two business analysis techniques here, the Cost-Benefit Analysis supported by a Benefits Dependency Network, applying them to our second option (2.2). We've went with this as it prevents us from claiming benefits we're possibly not responsible for by classifying each benefit as tangible or intangible. The Benefits Dependency Network is used to map each benefit to our business objective and the action taken to achieve that.
 
 
 #### Benefits
-- Software will greatly reduce the workload on the admin as most will be done automatically. (admin will still be able to use manual intervention where necessary, this intervention won't be nearly the work they would have to commit to before)
-- May reduce the likelihood of a double-booking/conflict through implemented features
-- If there happened to be an unexpected reason why the current timetable doesn't work, creating a new one wont take long or stress the course leaders out
-- Easier management of multiple teaching sessions
-- Scalable architecture to allow for future expansion into other courses
+The following benefits addresses the weaknesses as per 2.1: The time and effort taken to manually allocate technicians and equipment, double booking of technicians and possible inefficient use. 
+
+| # | Benefit | Type | When | Measure |
+| --- | --- | --- | --- | --- |
+| 1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of browsing the CSV and creating invites individually using Outlook | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
+| 2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
+| 3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
+| 4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
+
+Benefits Dependency Network: 
+
+Business Objective:
+
+| Enabling Change | Business change | Benefit # |
+| --- | --- | --- |
+| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the CSV and creating invites using Outlook | 1 |
+| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | 2 |
+| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | 3 |
+| Design for expansion | Other courses can adopt the system later on | 4 |
 
 #### Costs and Constraints
 - Time required for designing, developing, testing, debugging, maintenance and updates of the software
