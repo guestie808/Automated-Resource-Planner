@@ -38,6 +38,7 @@
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
 | v0.40 | 14/12/26 | 3.3 Completed | Kyran |
 | v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
+| v0.42 | 14/12/26 | description added for the gannt chart | Morgan |
 
 
 ## Document Particulars
@@ -48,7 +49,7 @@
 | Name | Contribution |
 | ------------------ | --- |
 | Tyler Guest        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li></li> <li></li> <li></li></ul> |
-| Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li></li> <li></li> <li></li></ul> |
+| Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li></li> <li>creating the gannt chart</li> <li>2.2 draft and changes</li></ul> |
 | Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
 | Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
@@ -327,6 +328,8 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 *Here you'll want to create the project schedule, including all tasks, deadlines and milestones, and place them on a timeline (e.g. Gannt chart)*
 
 ![image](mdFileImages/ganttChart.png)
+
+The gannt chart shows the development timeline for the Automated Resource planning system, The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation, technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
 
 
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
