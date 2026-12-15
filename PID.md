@@ -49,8 +49,9 @@
 | v0.49 | 15/12/26 | 3.4 Corrected some inconsistencies across the PID | Kyran |
 | v0.50 | 15/12/26 | Added ARP UI mock-up to Appendicies A, Additions to glossary | Kyran |
 | v0.51 | 15/12/26 | 3.6 and 4.1 Tweaked. 3 Intro and 5 Completed | Tyler |
-| v0.52  | 15/12/26 | 2.2 Refined after feedback | Morgan |
+| v0.52 | 15/12/26 | 2.2 Refined after feedback | Morgan |
 | v0.53 | 15/12/26 | 3 Intro Tweaked | Tyler |
+| v0.54 | 15/12/26 | Reworking in 2.1 | Will |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -169,7 +170,7 @@ Below in the table, you will find a SWOT Analysis of the problem.
 | ---- | -------- |
 | Strengths | The largest strength for the current system in place, is the ability to customise the timetable the department puts out. What I mean by that, is that because there isn’t a pre-made algorithm and it’s done by hand, the individual/individuals marking the timetable can move things around physically as they feel like it. <br>What is also good about the current system, is it is being executed by staff who have most likely done this before many a time and know what they want from the finished timetable. |
 | Weaknesses | The process of timetable production is a very time-consuming process. Lots of checks must be made along the way to ensure mistakes are ironed out before they build up and have a chance of entering the final rendition. Human error is the largest factor when it comes to weaknesses in creating timetables at a cohort scale. <br>Some examples of some of the errors which could arise would be rooms being double booked, allocation of unsuitable or unavailable equipment, double booking of teachers, students or assisting staff, and potentially other unforeseen scheduling errors. |
-| Opportunities | Making sure human error is not a factor in creating the final timetable is an unmissable opportunity. Using software to make all the checks which could get missed by a human would save having to spend time redoing the timetable and having to fix an overlap in students and staff on the day. <br>There is also a large return on investment for the time saved from creating the timetable from scratch. If the staff in charge of creating and sending out the timetable just has to spend a short period of time, say 15-20 minutes, opening a piece of software, double checking they like what it has produced them, and then sending it out, this has saved that individual the hours – and potentially weeks in some cases – it would have normally taken. |
+| Opportunities | Making sure human error is not a factor in creating the final timetable is an unmissable opportunity. Using software to make all the checks which could get missed by a human would save having to spend time redoing the timetable and having to fix an overlap in students and staff on the day. <br>There is also a large return on investment for the time saved from creating the timetable from scratch. The success criteria of the software is to reduce the schedule processing time by at least 50%, so this could save the staff creating the timetable many hours of work, which will then scale in the long-run. |
 | Threats | Problems my arise if the timetable the program is tasked with completing is mathematically impossible to fit, and where a human could make some substitutions based on intuition and common sense, the computer won’t be able to do that. It is important that while the software will save a great deal of time for the staff involved, it may still require supervision to ensure the correct timetable has been produced. This will, however, still save a great deal of time. |
 
 I thought a SWOT analysis was the right business analysis to use for this example, because it allows the positives from the original system be shown without being drowned out by the proposed alternative. We aren’t fixing a completely broken system, just improving the time efficiency and accuracy with in.
