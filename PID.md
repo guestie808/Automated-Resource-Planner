@@ -228,7 +228,13 @@ Business Objective: To replace the current laborious scheduling system with our 
 - We're only using dummy Azure accounts for technicians have have no practice operating in a real university environment. There is uncertainty in problems that could be faced in real use.
 
 ## 3 Project Scope
-### 3.1 Scope - Inclusions and Exclusions
+Our Automated Resource Planner will take a CSV from the user, rejecting any alternate file types, as well as any CSV files in the wrong format, meaning they are not compatible with the system. Once processed, all information extracted from the CSV will be clearly displayed to the user through a simple, clean, and intuitive UI, splitting up the timetabled events from the CSV into their own "module" categories. The user can then click on any of these given categories to see current and upcoming events, and a quick view of details relevant to each event. As a side note, the system will also automatically trim 10 minutes off of the start of every event (making it start 10 minutes later), but only for the users view. Once the resulting calendar is exported, only the technician will see the full duration, with a note explaining that the first 10 minutes is to be used to setup equipment. 
+
+When clicking on an individual event, the user will then be able to assign technicians/ equipment, and will also have the option to add any supporting documentation, along with any additional notes needed. They will be able to do this to as many events as they see fit, before then pressing export, and a Microsoft Events calendar being created, alongside invites for all relevant attendees, including staff, students, and technicians.
+
+When technicians receive their invite, they will be able to accept or deny, based on their availability, and then will have to contact the staff member that setup the schedule to then sort an alternative arrangement.
+
+### 3.1 Inclusions and Exclusions
 Inclusions:
 - CSV import
 - Automated technician allocation
@@ -295,7 +301,6 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 | I2 | The team's familiarity with the language python varies and have no familiarity with the service used (Azure). | Development will be slow initially | Allow time in first few sprints for learning and experimentation | Project Manager & Developeers |
 | I3 | There's currently no timing for how long the current system takes | Our benefit (B1) Becomes intangible without it as we cant prove a 50% reduction in schedule processing time | Contact our client for how a timing of how long it currently takes or trial it ourselves and time it | Project Manager & Developers |
 
-
 ### 3.6 Dependencies
 #### Logical
 - Development of the systems UI cannot begin until UI Design has been finalised
@@ -307,26 +312,24 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
   - Invites are created to be sent to staff, students, technicians
 - Testing starts when backend starts - testing done recursively through development of system
 
-#### Resource
-- Requires a detailed CSV from the client providing relevant information to base our code around
-
 #### Preferential
 - System will be put through a final, all-inclusive test to ensure all features work as intended
 - UI may be polished/ beautified before system is implemented
 
 #### External
 - If Microsoft services go down, users will not be able to accept invites to the calendars created by the system, and they will also not be able to look at previously created ones either
+- CSV from the client provided must be an accurate representation of the CSVs that will be used by the end user, or the system will not work with CSVs imported
+- Relying on user having access/ a login to Azure so that the system can output calendars, events, and invites to Microsoft Outlook Calendar
 
 ## 4 Communications and Stakeholders
 
 We used email to contact the client with updates and queries, with a minimum gap of 2 weeks. Hazel Jordan is the main client we have contact with, however the product is intended for many staff at The University of the West of England. The aim of these emails as either read only updates or short conversations is to stop us as a team from making decisions at an early stage which the client doesn’t want in the final project, which we then must go back later and waste time fixing. 
 Every week we have an in-person meeting with our supervisor, as well as keeping her informed on our work. These meetings are helpful to make sure we are sticking to a good time schedule, sharing work properly and keeping our quality of work to a good standard.
 
-
 ### 4.1 Reporting
-A majority of the monitoring of the project will be done using GitHub's commit logs, as it makes it clear what changes were made, when changes were made, and by whom. Also removes the need to log changes externally, saving time and reducing risk of errors.
+A majority of the monitoring of the project will be done using GitHub's commit logs, as it makes it clear what changes were made, when changes were made, and by whom. Also removes the need to log changes externally, saving time and reducing risk of errors. There will be an imposed format for each commit so that version control is easy to maintain, and all changes made are tied correctly to each version, properly utilising GitHubs name and description sections when making commits to a repo.
 
-Team meetings will be held at the beginning of each week with our supervisor, discussing changes made in the past week and next steps for the week ahead. We will also have "milestone" mid-week meetings as a team to discuss progress made on the tasks delegated in the supervisor meetings, and to make any readjustments based on time, contributions, assistance, etc., ready for next start-of-week meeting.
+Team meetings will be held at the beginning of each week with our supervisor, discussing changes made in the past week and next steps for the week ahead. We will also have "milestone" mid-week meetings as a team to discuss progress made on the tasks delegated in the supervisor meetings, and to make any readjustments based on time, contributions, assistance, etc., ready for next start-of-week meeting. On top of these pre-defined weekly meetings, we will also be having meetings with our client at certain intervals once we agree as a team that we have a good amount of progress to show and discuss with the client, taking feedback on what she likes about the direction the developments going, and any comments she may have on things she would like changed, following our scrum agile approach we defined earlier in the project.
 
 ### 4.2 Project Team Membership and Roles
 
@@ -339,11 +342,13 @@ Team meetings will be held at the beginning of each week with our supervisor, di
 | Connor Bond-Webber | Developer |
 
 ## 5 Conclusion
+Compared to the inital brief we were given at the start of the project, the requirements the client has defined have changed. Originally, we were under the impression that the system would be used as a tool that takes a CSV file from the user, automatically assigns rooms, techncians, equipment, and supporting documents. However, after our first interview with the client and follow up emails after, we came to understand the brief more in depth as it shifted. We now understand the system will now take a CSV input from the user, which already includes room allocation, and give users the option to choose from available technicians and equipment, with the ability to add supporting documentation to the event. The differences between the two then being that we are no longer really automatically assigning much, but rather just giving users a more streamlined method of completing what they are already doing through the old Outlook client. At the start of planning, we expected auto room allocation to be the main task of the system, however, as we've found out that the room has already been assigned and included in the CSV, it means our focus can be shifted to other important aspects of the system, such as technician/ equipment allocation, and Microsoft Events invite creation.
 
-- Changes in brief from initial to current
-- Summarise aims and objectives: what we aim to achieve
-- Potential risks in terms of reaching our desired outcomes
-- Next steps
+Now that we fully understand the clients requirements at this stage, we have a firm idea of what we want to achieve in terms of the final system. The system will take a CSV import from the user, read and process it, returning an error if the CSV is invalid, or if the filetype uploaded is not correct. Once processed, the user will be able to view current and upcoming events through the intuitive UI, having access to information provided by the CSV. The user then has the ability to go into relevant events and assign available technicians and equipment, only being available if they are suitable for the module the event is for. Any supporting documentation can then be added alongside the technician/ equipment allocation. After all the events have been approved by the user, they can then press a button to have the system create a Microsoft Events Calendar and send all relevant participants an invite to the calendar, including staff, students, and technicians. 
+
+When developing the system, there are many risks, assumption, and issues involved that may impact the development process. These include things as simple as not being able to get the team together to discuss progress on the development for whatever reason, having issues contacting the client to arrange a meeting to give feedback on the system, or running out of time to complete the project, forcing us to rush certain aspects, resulting in the final outcome not being up to our and our clients expected standards. We will have precautions in place to try and avoid as many of these potential issues as possble, however, some may be completely unavoidable, and so we will have to improvise when the issue presents itself.
+
+Moving forward, reflecting on progress made so far, as a team, we need to prioritise and ensure that we are checking on progress made consistently as to not fall behind throughout development. With the number of potential issues that already exist, one of them about being team based meeting work, its best we try and mitigate that risk as much as possible, as that is the variable we have the most control over.
 
 ## 6 Appendices
 ### Appendix A – Related Documents 
