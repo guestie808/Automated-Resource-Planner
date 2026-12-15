@@ -40,7 +40,8 @@
 | v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
 | v0.42 | 14/12/26 | Description added for the gannt chart | Morgan |
 | v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
-| v0.44 | 15/12/26 | 3.2 Deliverals written | Will |
+| v0.44 | 15/12/26 | 3.2 Completed | Will |
+| v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -49,10 +50,10 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest        | <ul><li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li></ul> |
-| Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
-| Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
-| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li></ul> |
+| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li></ul> |
+| Morgan Jones | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
+| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
+| Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
 **Approvers (Accountable)**
