@@ -47,6 +47,7 @@
 | v0.48 | 15/12/26 | 2.2 Completed, gannt chart updated| Morgan |
 | v0.49 | 15/12/26 | 3.4 Corrected some inconsistencies across the PID | Kyran |
 | v0.50 | 15/12/26 | Added ARP UI mock-up to Appendicies A, Additions to glossary | Kyran |
+| v0.51 | 15/12/26 | 3.6 and 4.1 Tweaked. 3 Intro and 5 Completed | Tyler |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -55,7 +56,7 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li></ul> |
+| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li> <li>3.6 and 4.1 Tweaked. 3 Intro and 5 Completed</li></ul> |
 | Morgan Jones | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
 | Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li> 6A Late Stage UI Design completed </li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3, 3.4 & 3.5 expanded and completed</li> <li>Glossary</li> </ul> |
 | Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li> <li>Introduction to section 4</li></ul> |
@@ -277,7 +278,6 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 | D4 | Flag undisputable double bookings | Will Tuffrey | Develop Conflict Detection and Emailing to Staff |
 | D5 | Be suitable to adaptable to other courses in the future | Will Tuffrey | Functional and Useability Testing |
 
-
 ### 3.3 Risks
 
 | ID | Risk | Probability | Impact | Countermeasure | Owner |
@@ -292,7 +292,6 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 *Scales uses are low/medium/high and small/moderate/large*
 
 ### 3.4 Assumptions
-
 Our first assumption is that we can create a dummy Azure environment using the free student tier to integrate into the Automated Resource Planner (ARP) to create fake client staff ,technicians & lecturers, to populate and update timetables. Without this we'd be unable to build the ARP as intended or test it (D4). In the first few sprints of the development stage lead developer and testers will set up a bare-bones service to test events, calendars & python intergration.
 
 Another assumption is that we can filter out some information from the CSV as they wont require technicians, this can reduce unnecessary sessions in the ARP UI. To be sure of this the project manager can contact the client with identified session types in the sample CSV to confirm we can dismiss them.
@@ -316,7 +315,6 @@ Our last assumption is that the UI layer of the Automated Resource Planner can b
 | I3 | There's currently no timing for how long the current system takes | Our benefit (B1) Becomes intangible without it as we cant prove a 50% reduction in schedule processing time | Contact our client for how a timing of how long it currently takes or trial it ourselves and time it | Project Manager & Developers |
 
 ### 3.6 Dependencies
-
 #### Logical
 - Development of the systems UI cannot begin until UI Design has been finalised
 - Backend development cannot start until initial UI has been finished
@@ -337,7 +335,6 @@ Our last assumption is that the UI layer of the Automated Resource Planner can b
 - Relying on user having access/ a login to Azure so that the system can output calendars, events, and invites to Microsoft Outlook Calendar
 
 ## 4 Communications and Stakeholders
-
 We used email to contact the client with updates and queries, with a minimum gap of 2 weeks. Hazel Jordan is the main client we have contact with, however the product is intended for many staff at The University of the West of England. The aim of these emails as either read only updates or short conversations is to stop us as a team from making decisions at an early stage which the client doesn’t want in the final project, which we then must go back later and waste time fixing. 
 Every week we have an in-person meeting with our supervisor, as well as keeping her informed on our work. These meetings are helpful to make sure we are sticking to a good time schedule, sharing work properly and keeping our quality of work to a good standard.
 
@@ -354,7 +351,7 @@ Team meetings will be held at the beginning of each week with our supervisor, di
 | Morgan Jones | Developer |
 | Kyran Boyce | UI Designer, Developer |
 | Will Tuffrey | Lead Developer |
-| Connor Bond-Webber | Developer |
+| Connor Bond-Webber | Lead Tester, Developer |
 
 ## 5 Conclusion
 Compared to the inital brief we were given at the start of the project, the requirements the client has defined have changed. Originally, we were under the impression that the system would be used as a tool that takes a CSV file from the user, automatically assigns rooms, techncians, equipment, and supporting documents. However, after our first interview with the client and follow up emails after, we came to understand the brief more in depth as it shifted. We now understand the system will now take a CSV input from the user, which already includes room allocation, and give users the option to choose from available technicians and equipment, with the ability to add supporting documentation to the event. The differences between the two then being that we are no longer really automatically assigning much, but rather just giving users a more streamlined method of completing what they are already doing through the old Outlook client. At the start of planning, we expected auto room allocation to be the main task of the system, however, as we've found out that the room has already been assigned and included in the CSV, it means our focus can be shifted to other important aspects of the system, such as technician/ equipment allocation, and Microsoft Events invite creation.
@@ -380,7 +377,6 @@ The gannt chart shows the development timeline for the Automated Resource planni
 1. This is the main screen you're greeted with in the Automated Resource Planner after importing the CSV. After processing has been complete all sessions are then grouped into their courses which can be searched through by course named or staff. <img width="2560" height="1440" alt="Main Menu v2" src="https://github.com/user-attachments/assets/882abdd6-76ee-42fa-878c-bb57dd0a04e2" />
 2. After selecting a course you're shown all the sessions it contains and are able to select what upcoming sessions you want to arrange. <img width="2560" height="1440" alt="Selection" src="https://github.com/user-attachments/assets/758990e9-7c18-42f9-809e-61e56f79ee9c" />
 3. Here is where the technician assignment and equipment prefill happens (D2 & D4). The equipment field is not final and will be changed to buttons. <img width="2560" height="1440" alt="Assignment" src="https://github.com/user-attachments/assets/17f61e53-33c8-4ea0-a4db-74208ce48952" />
-
 
 
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
