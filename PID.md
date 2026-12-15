@@ -185,10 +185,10 @@ The following benefits addresses the weaknesses as per 2.1: The time and effort 
 
 | ID | Benefit | Type | When | Measure |
 | --- | --- | --- | --- | --- |
-| B-1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of importing the CSV into outlook and creating invites individually | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
-| B-2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
-| B-3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
-| B-4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
+| B1 | Less time finding sessions & Creating invites: After import all courses and their staff are displayed so sessions are directly selected instead of importing the CSV into outlook and creating invites individually | Tangible | Long term (Every Semester) | Time how long the current system takes from finding the session until sending the invite using current system against time taken by ARP (Target is 50% reduction) |
+| B2 | Less manual allocation: Technicians are automatically matched to sessions and equipment is pre-filled from previous uses requiring staff to only need to confirm or correct infomation | Tangible | Long term | Amount of technicians and equipment allocations without manual change (Target of 75% success rate) |
+| B3 | Fewer scheduling errors: Clashes with technicians timetables are flagged before invitations go out instead of being brought up afterwards | Intangible | Long Term | Percentage of timetable overlaps flagged before invitations are sent (Target of 100%) |
+| B4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
 
 ##### Benefits Dependency Network: 
 
@@ -196,23 +196,23 @@ Business Objective: ***NEEDS FILLING***
 
 | Enabling Change | Business change | ID |
 | --- | --- | --- |
-| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | B-1 |
-| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | B-2 |
-| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | B-3 |
-| Design for expansion | Other courses can adopt the system later on | B-4 |
+| CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | B1 |
+| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | B2 |
+| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | B3 |
+| Design for expansion | Other courses can adopt the system later on | B4 |
 
 #### Costs
 
 | Cost | Type | Estimate |
 | --- | --- | --- |
-| Development effort (Designing, coding, testing, debugging) | Tangible  (one-off) | ? person-hours |
-| Documentations, user guides and demonstratiion | Tangible (one-off) | ? person-hours |
+| Development effort (Designing, coding, testing, debugging) | Tangible  (one-off) | ? person-hours | 18th jan - 22 march 
+| Documentations, user guides and demonstration | Tangible (one-off) | ? person-hours | 2 weeks
 | Test data and test environment (Sample CSVs, Dummy Azure accounts) | Tangible (one-off) | ? person-hours |
 | Clients time for interviews & feedback meetings | Tangible (one-off) | 42 person-hours |
 | Hardware and software licences | Tangible (one-off) | £0. We're only using free tools and existing devices. Client is assumed to already have the required licences and dummy azure cloud is free for students |
 
 ***'CALCULATE PERSON HOURS AFTER AGREEING 'WORKING WEEKS'^^^^***
-*Time estimates are based off of the assumption everyone puts in 3 hours a week. 'Person-hours' = hours worked x number of people*
+*Time estimates are based off of the assumption everyone puts in 2 hours a week. 'Person-hours' = hours worked x number of people*
 
 #### Constraints
 **Time**: 
@@ -265,12 +265,12 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 
 | # | Risk | Probability | Impact | Countermeasure | Owner |
 | --- | --- | --- | --- | --- | --- |
-| R-1 | Services that we use (eg Azure) have their support dropped or require money, breaking features in the ARP | Low | Moderate | Use widely supported services and include a basic ICS output function to add redundancy | Developers |
-| R-2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
-| R-3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers
-| R-4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
-| R-5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
-| R-6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
+| R1 | Services that we use (eg Azure) have their support dropped or require money, breaking features in the ARP | Low | Moderate | Use widely supported services and include a basic ICS output function to add redundancy | Developers |
+| R2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
+| R3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers
+| R4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
+| R5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
+| R6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
 
 ### 3.4 Assumptions
 *What assumptions have been made during the planning of the project?* 
@@ -285,11 +285,12 @@ IN PROGRESS - Kyran
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
 
-IN PROGRESS - Kyran
-
 | ID | Issue | Effect | Action | Owner |
 | --- | --- | --- | --- | --- |
-| I-1 | Assigning technicians to multiple adjacent rooms is a known coding challange | If coded incorrectly, allocations break the vicinity rules (1.4) and damage the benefit B2 | Research rooms on campus and study floor plans to ease implementation | Developers | 
+| I1 | Assigning technicians to multiple adjacent rooms is a known coding challange | If coded incorrectly, allocations break the vicinity rules (1.4) and damage the benefit B2 | Research rooms on campus and study floor plans to ease implementation | Developers |
+| I2 | The team's familiarity with the language python varies and have no familiarity with the service used (Azure). | Development will be slow initially | Allow time in first few sprints | Project Manager and Developeers |
+| T3 | | | | |
+
 
 - Assigning technicians to multiple/adjacent rooms
 
