@@ -14,34 +14,35 @@
 ## Document Control
 | Version | Issued | Details of Change | Author |
 | --- | --- | --- | --- |
-| v0.10 | 23/10/26 | 1.1-1.3 draft | Tyler |
+| v0.10 | 23/10/26 | 1.1-1.3 Draft | Tyler |
 | v0.11 | 26/10/26 | Initial interview questions written | Tyler, Kyran, Will, Morgan |
 | v0.12 | 27/10/26 | Mock up designs created for interview | Tyler, Kyran, Will, Morgan, Connor |
 | v0.13 | 28/10/26 | Initial meeting with client | Tyler, Kyran, Morgan, Connor |
 | v0.14 | 01/11/26 | Interview transcript processed, summarised | Tyler |
-| v0.15 | 01/11/26 | Expanding 1.1 Purpose section | Connor |
-| v0.16 | 01/11/26 | Expanding 1.3 Approach | Will |
+| v0.15 | 01/11/26 | Expanding 1.1 purpose section | Connor |
+| v0.16 | 01/11/26 | Expanding 1.3 approach | Will |
 | v0.17.0 | 08/11/26 | 2.1-2.3 Draft | Connor |
 | v0.17.1 | 08/11/26 | Expansion of the section 2.3 draft (excluding a proper expansion of "Costs") | Will |
-| v0.18 | 09/11/26 | 1.4 Completed and 2.3 Feedback | Tyler |
+| v0.18 | 09/11/26 | 1.4 Completed and 2.3 feedback | Tyler |
 | v0.19 | 09/11/26 | 1.2 Completed | Kyran |
 | v0.20 | 15/11/26 | 2.2 Completed | Morgan |
 | v0.21 | 15/11/26 | 2.3 Tidied up | Will |
-| v0.22 | 29/11/26 | Late Stage Rough Design  | Kyran |
+| v0.22 | 29/11/26 | Late stage rough design  | Kyran |
 | v0.23 | 29/11/26 | Notes on 3.4 & 3.5 | Kyran |
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
-| v0.30 | 30/11/26 | 3.1-3.6 initial draft | Tyler, Kyran, Morgan, Will, Connor |
+| v0.30 | 30/11/26 | 3.1-3.6 Initial draft | Tyler, Kyran, Morgan, Will, Connor |
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
-| v0.32 | 11/12/26 | Gantt Chart Draft Completed (will be refined possibly using different tool), 2.2 Tidied| Morgan |
+| v0.32 | 11/12/26 | Gantt chart draft completed (will be refined possibly using different tool), 2.2 Tidied| Morgan |
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
-| v0.34 | 14/12/26 | 2.3 Completed with Business techniques, minor tweaks to 1.1, 1.4| Kyran |
+| v0.34 | 14/12/26 | 2.3 Completed with business techniques, minor tweaks to 1.1, 1.4| Kyran |
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
 | v0.40 | 14/12/26 | 3.3 Completed | Kyran |
-| v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
+| v0.41 | 14/12/26 | 3.4 & 3.5 In progress | Kyran |
 | v0.42 | 14/12/26 | Description added for the gannt chart | Morgan |
 | v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
 | v0.44 | 15/12/26 | 3.2 Completed | Will |
 | v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
+| v0.46 | 15/12/26 | 3.5 Completed | Kyran |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -52,7 +53,7 @@
 | ------------------ | --- |
 | Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li></ul> |
 | Morgan Jones | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
-| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
+| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 & 3.5 expanded and completed</li> </ul> |
 | Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
@@ -281,18 +282,17 @@ IN PROGRESS - Kyran
 - There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present
 - That all the staff are using Windows
 - The clients have the relevant licences to run the application
+- the page the ui was designed on will have a smooth transition
 
 ### 3.5 Issues
 *Are there any pre-existing issues needing resolution during project execution.* 
 
 | ID | Issue | Effect | Action | Owner |
 | --- | --- | --- | --- | --- |
-| I1 | Assigning technicians to multiple adjacent rooms is a known coding challange | If coded incorrectly, allocations break the vicinity rules (1.4) and damage the benefit B2 | Research rooms on campus and study floor plans to ease implementation | Developers |
-| I2 | The team's familiarity with the language python varies and have no familiarity with the service used (Azure). | Development will be slow initially | Allow time in first few sprints | Project Manager and Developeers |
-| T3 | | | | |
+| I1 | Assigning technicians to multiple adjacent rooms is a known coding challenge | If coded incorrectly, allocations break the vicinity rules (1.4) and ruins our claimed benefit (B2) | Research rooms on campus and study floor plans to ease implementation | Developers |
+| I2 | The team's familiarity with the language python varies and have no familiarity with the service used (Azure). | Development will be slow initially | Allow time in first few sprints for learning and experimentation | Project Manager & Developeers |
+| I3 | There's currently no timing for how long the current system takes | Our benefit (A1) Becomes intangible without it as we cant prove a 50% reduction in schedule processing time | Contact our client for how a timing of how long it currently takes or trial it ourselves and time it | Project Manager & Developers |
 
-
-- Assigning technicians to multiple/adjacent rooms
 
 ### 3.6 Dependencies
 #### Logical
