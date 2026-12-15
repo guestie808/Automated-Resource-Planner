@@ -40,6 +40,8 @@
 | v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
 | v0.42 | 14/12/26 | Description added for the gannt chart | Morgan |
 | v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
+| v0.44 | 15/12/26 | 3.2 Completed | Will |
+| v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -48,10 +50,10 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest        | <ul><li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li></ul> |
-| Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
-| Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
-| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li></ul> |
+| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li></ul> |
+| Morgan Jones | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
+| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
+| Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
 **Approvers (Accountable)**
@@ -108,28 +110,28 @@
 ### 1.1 Purpose
 The purpose of this project is to develop an automated resource planner to improve and replace the current manual process of scheduling practical sessions. The new system will aim to reduce time and effort required for staff to organise sessions by automating the allocation of equipment and technicians using timetable data imported from CSV files.
 
-This new system will check the timetable data and match each practical session with the needed resources that is also based on availability, for example allocating the appropriate technician needed for the room as well as the auto-fill/sugguestions of eqiptment required and passing of additional infomation.
+This new system will check the timetable data and match each practical session with the needed resources that is also based on availability, for example allocating the appropriate technician needed for the room as well as the auto-fill/ suggestions of equipment required and passing of additional information.
 
 Another key feature is a way of managing and distributing any updates or relevant information to the technician, equipment and room calendars, such as technician availability.
 
 The system should also prioritise ease of use, providing a clear and straightforward interface that allows staff to import timetables, review generated schedules and manage resource allocations in a simple and accessible way for all staff members.
 
-Finally the project may include a system to avoid, scheduling conflicts, like rooms not having the right equipment or a technician not being able to set up the equipment due to not being given reasonable before and after sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system 
+Finally the project may include a system to avoid scheduling conflicts like rooms not having the right equipment or a technician not being able to set up the equipment due to not being given reasonable before and after sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system.
 
 ### 1.2 Aims & Objectives
 Long Term Aims:
-- To develop a fully functional & autonomous windows application capable of assigning vacant rooms and appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
+- To develop a fully functional & autonomous Windows application capable of assigning vacant rooms and appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
 - To implement direct integration for Microsoft azure systems. Allowing the automation of updates to student, technician and room timetables directly, further decreasing the manual intervention required.
 - To design the software with expansion in mind to allow adaptations in the future to support more departments across the university.
 
 Short Term Objectives:
-  - To create various draft designs to work out an appropriate Windows UI that'll be extremely user-friendly. Interviews with the client will be held to work out usability and efficiency.
-  - Developing a system that'll read CSV's with little to no error, using black & white box testing, extracting and sorting all the information regarding students, class dates and requirements.
-  - Coding an early build that could test the systems output using .ICS files , creating invites that will prove output functionality.
+- To create various draft designs to work out an appropriate Windows UI that'll be extremely user-friendly. Interviews with the client will be held to work out usability and efficiency.
+- Developing a system that'll read CSV's with little to no error, using black & white box testing, extracting and sorting all the information regarding students, class dates and requirements.
+- Coding an early build that could test the systems output using .ICS files, creating invites that will prove output functionality.
 
 ### 1.3 Approach
-We will use an Agile oriented approach for ensuring the goals of this project are met on time and to a good standard of work. This method allows for regular checks with the client to make sure their requests are met.
-Using the Scrum agile framework with sprints is a great way to ensure this.
+We will use an agile oriented approach for ensuring the goals of this project are met on time and to a good standard of work. This method allows for regular checks with the client to make sure their requests are met.
+Using the scrum agile framework with sprints is a great way to ensure this.
 
 Regular and frequent communication with the client is vital to gain feedback on each iteration of the project. We aim to email the client regularly (weekly/biweekly, timescale to be determined within the next week) and try to have a meeting (online or in person) in necessary intervals to give comprehensive updates on progress and try to incorporate the client’s own ideas which they may have in relation to the work committed since the last update.
 
@@ -150,7 +152,7 @@ Each member of the team will have their own specific roles for this project (Pro
 
 ## 2 Business Case
 ### 2.1 Background
-The Current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then must allocate equipment and technicians for each session one at a time. When this is complete, the staff making the timetable then distribute the timetabled sessions and their information to relevant students and teaching staff and assistants. There is ample evidence to support the time efficiency of this method is suboptimal and could be greatly benefited by a new approach.
+The current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then must allocate equipment and technicians for each session one at a time. When this is complete, the staff making the timetable then distribute the timetabled sessions and their information to relevant students and teaching staff and assistants. There is ample evidence to support the time efficiency of this method is suboptimal and could be greatly benefited by a new approach.
 
 Below in the table, you will find a SWOT Analysis of the problem.
 
@@ -169,7 +171,7 @@ There are several possible solutions that can be considered to address the manua
 Option 1 would be to use a different calendar based application. During the initial design stage, there are multiple different approaches to presenting and managing the schedule that we considered. These included weekly and monthly calendar layouts. A weekly calendar would provide a more detailed way of practical teaching sessions, this would prove useful for to identify which rooms, technicians and equipment are being used on particular days. This would be useful to identify busy periods, resource planning requirements in advance and understanding the distribution of practical's throughout the week. Alternatively, a monthly  calendar could provide a broader overview of teaching sessions coming up. This would be useful for once again identifying busy periods, resource planning and understanding the distributions of practical sessions throughout a month.
 Rather than these being separate systems, they would both be incorporated into one application with different views. This would allow staff to swap between weekly and monthly depending on their requirements.
 
-Option 2 is to develop a fully automated resource planning system (ARP),  this would directly address the requirements outlined in the project brief and our client meeting.  This system would import the timetable csv and automatically process the teaching sessions which it would compare the requirements of each section against availability of rooms, equipment and technicians before allocating necessary resources, any interventions will be sent to the relevant staff for them to sort out. This would then be sent by email to the technicians, students and course staff with an invite which will put these on the calendars for said people. A really important advantage of this approach is that it addresses the problems with the current approach by reducing manual intervention and it would help prevent double bookings, improve resource utilisation and provide a more consistent scheduling process. This application could also use the calendar layouts mentioned in option 3 allowing users to view the schedule in different formats.
+Option 2 is to develop a fully automated resource planning system (ARP), this would directly address the requirements outlined in the project brief and our client meeting. This system would import the timetable csv and automatically process the teaching sessions which it would compare the requirements of each section against availability of rooms, equipment and technicians before allocating necessary resources, any interventions will be sent to the relevant staff for them to sort out. This would then be sent by email to the technicians, students and course staff with an invite which will put these on the calendars for said people. A really important advantage of this approach is that it addresses the problems with the current approach by reducing manual intervention and it would help prevent double bookings, improve resource utilisation and provide a more consistent scheduling process. This application could also use the calendar layouts mentioned in option 3 allowing users to view the schedule in different formats.
 
 Option 2 could potentially  incorporate the weekly and monthly calendar layouts mentioned in option 1. This would allow university staff to review the generated schedules in different formats making it easier to monitor resource availability, identify potential problems and manage changes.
 
@@ -223,8 +225,6 @@ Business Objective: ***NEEDS FILLING***
 - We're only using dummy Azure accounts for technicians have have no practice operating in a real university environment. There is uncertainty in problems that could be faced in real use.
 
 ## 3 Project Scope
-*Project scope defines the goals, constraints, workflow management, strategies, tasks and deliverables of the project. Again, while some of this is touched upon in the project definition section, this is a more comprehensive account of all the work to be done in the project.*
-
 ### 3.1 Scope - Inclusions and Exclusions
 Inclusions:
 - CSV import
@@ -248,14 +248,17 @@ Exclusions:
 - Monitoring of student attendance
 
 ### 3.2 Deliverables
-*How will the board know that the project has been completed successfully? What products or activities need to be delivered to achieve the project aim and objectives?* 
 
-*Don’t include management deliverables (e.g. PID, report, lessons learned, presentation, Gantt chart), focus on product deliverables. Remember your report must include a section on each deliverable, so don’t add too many.* 
+Most of the deliverables will be lead by Will Tuffrey, as he will be the lead developer for the implementation stage of the project. The stage is taken from the appropreate part of the Gantt Chart (see section 6).
+
 | Deliverable | Lead | Stage |
-| --- | --- | --- |
-| CSV importing | | |
-| Intuitive UI | | |
-| Automated allocation system | | |
+| ----------- | ---- | ----- |
+| Intuitive UI | Kyran Boyce | Create the System Interface |
+| Automated allocation system | Will Tuffrey | Design Database and System Structure |
+| Accurate CSV reading and extraction | Will Tuffrey | Develop CSV Import Functionality |
+| Flag undisputable double bookings | Will Tuffrey | Develop Conflict Detection and Emailing to Staff |
+| Be suitable to adaptable to other courses in the future | Will Tuffrey | Functional and Useability Testing |
+
 
 ### 3.3 Risks
 ***Completing text here later***
@@ -292,16 +295,32 @@ IN PROGRESS - Kyran
 - Assigning technicians to multiple/adjacent rooms
 
 ### 3.6 Dependencies
-*What are the main interdependencies between project deliverables?*
-- A detailed CSV providing relevant infomation to base our code around
-- 
+#### Logical
+- Development of the systems UI cannot begin until UI Design has been finalised
+- Backend development cannot start until initial UI has been finished
+- Backend development cannot finish until:
+  - File import system has been developed
+  - Technician/ equipment allocation has been developed
+  - Equipment grace period system developed
+  - Invites are created to be sent to staff, students, technicians
+- Testing starts when backend starts - testing done recursively through development of system
+
+#### Resource
+- Requires a detailed CSV from the client providing relevant information to base our code around
+
+#### Preferential
+- System will be put through a final, all-inclusive test to ensure all features work as intended
+- UI may be polished/ beautified before system is implemented
+
+#### External
+- If Microsoft services go down, users will not be able to accept invites to the calendars created by the system, and they will also not be able to look at previously created ones either
 
 ## 4 Communications and Stakeholders
 *List the channels of communication the project will be using, what they will be used for and who the intended audience will be.  List the people who will be affected by the work and/or benefits of the project. List anyone else who needs to be kept informed about aspects of the work.*
 ### 4.1 Reporting
 A majority of the monitoring of the project will be done using GitHub's commit logs, as it makes it clear what changes were made, when changes were made, and by whom. Also removes the need to log changes externally, saving time and reducing risk of errors.
 
-Aiming to delegate and complete tasks weekly, having team meetings weekly too to check-up on team progress.
+Team meetings will be held at the beginning of each week with our supervisor, discussing changes made in the past week and next steps for the week ahead. We will also have "milestone" mid-week meetings as a team to discuss progress made on the tasks delegated in the supervisor meetings, and to make any readjustments based on time, contributions, assistance, etc., ready for next start-of-week meeting.
 
 ### 4.2 Project Team Membership and Roles
 
@@ -314,6 +333,7 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 | Connor Bond-Webber | Developer |
 
 ## 5 Conclusion
+
 - Changes in brief from initial to current
 - Summarise aims and objectives: what we aim to achieve
 - Potential risks in terms of reaching our desired outcomes
@@ -321,8 +341,6 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 
 ## 6 Appendices
 ### Appendix A – Related Documents 
-
-*Here you'll want to create the project schedule, including all tasks, deadlines and milestones, and place them on a timeline (e.g. Gannt chart)*
 
 ![image](mdFileImages/ganttChart.png)
 
