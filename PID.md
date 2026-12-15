@@ -170,7 +170,7 @@ There are several possible solutions that can be considered to address the manua
 Option 1 would be to use a different calendar based application. During the initial design stage, there are multiple different approaches to presenting and managing the schedule that we considered. These included weekly and monthly calendar layouts. A weekly calendar would provide a more detailed way of practical teaching sessions, this would prove useful for to identify which rooms, technicians and equipment are being used on particular days. This would be useful to identify busy periods, resource planning requirements in advance and understanding the distribution of practical's throughout the week. Alternatively, a monthly  calendar could provide a broader overview of teaching sessions coming up. This would be useful for once again identifying busy periods, resource planning and understanding the distributions of practical sessions throughout a month.
 Rather than these being separate systems, they would both be incorporated into one application with different views. This would allow staff to swap between weekly and monthly depending on their requirements.
 
-Option 2 is to develop a fully automated resource planning system (ARP),  this would directly address the requirements outlined in the project brief and our client meeting.  This system would import the timetable csv and automatically process the teaching sessions which it would compare the requirements of each section against availability of rooms, equipment and technicians before allocating necessary resources, any interventions will be sent to the relevant staff for them to sort out. This would then be sent by email to the technicians, students and course staff with an invite which will put these on the calendars for said people. A really important advantage of this approach is that it addresses the problems with the current approach by reducing manual intervention and it would help prevent double bookings, improve resource utilisation and provide a more consistent scheduling process. This application could also use the calendar layouts mentioned in option 3 allowing users to view the schedule in different formats.
+Option 2 is to develop a fully automated resource planning system (ARP), this would directly address the requirements outlined in the project brief and our client meeting. This system would import the timetable csv and automatically process the teaching sessions which it would compare the requirements of each section against availability of rooms, equipment and technicians before allocating necessary resources, any interventions will be sent to the relevant staff for them to sort out. This would then be sent by email to the technicians, students and course staff with an invite which will put these on the calendars for said people. A really important advantage of this approach is that it addresses the problems with the current approach by reducing manual intervention and it would help prevent double bookings, improve resource utilisation and provide a more consistent scheduling process. This application could also use the calendar layouts mentioned in option 3 allowing users to view the schedule in different formats.
 
 Option 2 could potentially  incorporate the weekly and monthly calendar layouts mentioned in option 1. This would allow university staff to review the generated schedules in different formats making it easier to monitor resource availability, identify potential problems and manage changes.
 
@@ -224,8 +224,6 @@ Business Objective: ***NEEDS FILLING***
 - We're only using dummy Azure accounts for technicians have have no practice operating in a real university environment. There is uncertainty in problems that could be faced in real use.
 
 ## 3 Project Scope
-*Project scope defines the goals, constraints, workflow management, strategies, tasks and deliverables of the project. Again, while some of this is touched upon in the project definition section, this is a more comprehensive account of all the work to be done in the project.*
-
 ### 3.1 Scope - Inclusions and Exclusions
 Inclusions:
 - CSV import
@@ -270,7 +268,7 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 | R-2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
 | R-3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers
 | R-4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
-| R-5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
+| R-5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
 | R-6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
 
 ### 3.4 Assumptions
@@ -295,16 +293,32 @@ IN PROGRESS - Kyran
 - Assigning technicians to multiple/adjacent rooms
 
 ### 3.6 Dependencies
-*What are the main interdependencies between project deliverables?*
-- A detailed CSV providing relevant infomation to base our code around
-- 
+#### Logical
+- Development of the systems UI cannot begin until UI Design has been finalised
+- Backend development cannot start until initial UI has been finished
+- Backend development cannot finish until:
+  - File import system has been developed
+  - Technician/ equipment allocation has been developed
+  - Equipment grace period system developed
+  - Invites are created to be sent to staff, students, technicians
+- Testing starts when backend starts - testing done recursively through development of system
+
+#### Resource
+- Requires a detailed CSV from the client providing relevant information to base our code around
+
+#### Preferential
+- System will be put through a final, all-inclusive test to ensure all features work as intended
+- UI may be polished/ beautified before system is implemented
+
+#### External
+- If Microsoft services go down, users will not be able to accept invites to the calendars created by the system, and they will also not be able to look at previously created ones either
 
 ## 4 Communications and Stakeholders
 *List the channels of communication the project will be using, what they will be used for and who the intended audience will be.  List the people who will be affected by the work and/or benefits of the project. List anyone else who needs to be kept informed about aspects of the work.*
 ### 4.1 Reporting
 A majority of the monitoring of the project will be done using GitHub's commit logs, as it makes it clear what changes were made, when changes were made, and by whom. Also removes the need to log changes externally, saving time and reducing risk of errors.
 
-Aiming to delegate and complete tasks weekly, having team meetings weekly too to check-up on team progress.
+Team meetings will be held at the beginning of each week with our supervisor, discussing changes made in the past week and next steps for the week ahead. We will also have "milestone" mid-week meetings as a team to discuss progress made on the tasks delegated in the supervisor meetings, and to make any readjustments based on time, contributions, assistance, etc., ready for next start-of-week meeting.
 
 ### 4.2 Project Team Membership and Roles
 
@@ -317,6 +331,7 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 | Connor Bond-Webber | Developer |
 
 ## 5 Conclusion
+
 - Changes in brief from initial to current
 - Summarise aims and objectives: what we aim to achieve
 - Potential risks in terms of reaching our desired outcomes
@@ -324,8 +339,6 @@ Aiming to delegate and complete tasks weekly, having team meetings weekly too to
 
 ## 6 Appendices
 ### Appendix A – Related Documents 
-
-*Here you'll want to create the project schedule, including all tasks, deadlines and milestones, and place them on a timeline (e.g. Gannt chart)*
 
 ![image](mdFileImages/ganttChart.png)
 
