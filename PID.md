@@ -42,9 +42,10 @@
 | v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
 | v0.44 | 15/12/26 | 3.2 Completed | Will |
 | v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
-| v0.46 | 15/12/26 | 3.5 Completed + notes added | Kyran |
+| v0.46 | 15/12/26 | 3.5 Completed + Business Analysis recommended for 2.2 & feedback added for Gantt Chart | Kyran |
 | v0.47 | 15/12/26 | Completed the introduction to section 4 | Will |
 | v0.48 | 15/12/26 | 2.2 Completed, gannt chart updated| Morgan |
+| v0.49 | 15/12/26 | 3.4 completed some inconsistency across the PID corrected | Kyran |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -55,7 +56,7 @@
 | ------------------ | --- |
 | Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li></ul> |
 | Morgan Jones | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
-| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 & 3.5 expanded and completed</li> </ul> |
+| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3, 3.4 & 3.5 expanded and completed</li> </ul> |
 | Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li> <li>Introduction to section 4</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
@@ -260,20 +261,19 @@ Exclusions:
 
 Most of the deliverables will be lead by Will Tuffrey, as he will be the lead developer for the implementation stage of the project. The stage is taken from the appropreate part of the Gantt Chart (see section 6).
 
-| Deliverable | Lead | Stage |
-| ----------- | ---- | ----- |
-| Intuitive UI | Kyran Boyce | Create the System Interface |
-| Automated allocation system | Will Tuffrey | Design Database and System Structure |
-| Accurate CSV reading and extraction | Will Tuffrey | Develop CSV Import Functionality |
-| Flag undisputable double bookings | Will Tuffrey | Develop Conflict Detection and Emailing to Staff |
-| Be suitable to adaptable to other courses in the future | Will Tuffrey | Functional and Useability Testing |
+| ID | Deliverable | Lead | Stage |
+| -- | ----------- | ---- | ----- |
+| D1 | Intuitive UI | Kyran Boyce | Create the System Interface |
+| D2 | Automated allocation system | Will Tuffrey | Design Database and System Structure |
+| D3 | Accurate CSV reading and extraction | Will Tuffrey | Develop CSV Import Functionality |
+| D4 | Flag undisputable double bookings | Will Tuffrey | Develop Conflict Detection and Emailing to Staff |
+| D5 | Be suitable to adaptable to other courses in the future | Will Tuffrey | Functional and Useability Testing |
 
 
 ### 3.3 Risks
-***Completing text here later***
 
-| # | Risk | Probability | Impact | Countermeasure | Owner |
-| --- | --- | --- | --- | --- | --- |
+| ID | Risk | Probability | Impact | Countermeasure | Owner |
+| -- | --- | --- | --- | --- | --- |
 | R1 | Services that we use (eg Azure) have their support dropped or require money, breaking features in the ARP | Low | Moderate | Use widely supported services and include a basic ICS output function to add redundancy | Developers |
 | R2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
 | R3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers |
@@ -282,27 +282,32 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 | R6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
 
 ### 3.4 Assumptions
-*What assumptions have been made during the planning of the project?* 
 
-## DEVELOPING POINTS LATER
-- We can create a dummy azure cloud system that'll cooperate with our application as planned. This involves creating fake technician accounts with timetables that we can populate and update using our application.
-- There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present
-- That all the staff are using Windows
-- The clients have the relevant licences to run the application
-- targets achievable
-- the page the ui was designed on will have a smooth transition
+Our first assumption is that we can create a dummy Azure environment using the free student tier to integrate into the Automated Resource Planner (ARP) to create fake client staff ,technicians & lecturers, to populate and update timetables. Without this we'd be unable to build the ARP as intended or test it (D4). In the first few sprints of the development stage lead developer and testers will set up a bare-bones service to test events, calendars & python intergration.
+
+Another assumption is that we can filter out some information from the CSV as they wont require technicians, this can reduce unnecessary sessions in the ARP UI. To be sure of this the project manager can contact the client with identified session types in the sample CSV to confirm we can dismiss them.
+
+We've also assumed that the CSV we're using is true to whats used currently and will stay consistent in the future. This matters because our entire import and validation system are designed around our sample CSV. Contact with the client regarding format stability can ensure our code wont become redundant in the future.
+
+As per 2.3 we've assumed each team member can put in 2 hours of work per week which is important as our person-hour estimates rely on it. Everyone needs to agree on a meetup date per week and stick closely to the Gantt chart sprints (Appendix A).
+
+The assumptions been made that we can achieve the targets we've set for ourselves in the success criteria (1.4), this is essential as our benefits (B1 & B2) depend on them. As addressed in issues (I3) the project manger is going to get current timings and the developers will compare with prototypes from early sprints.
+
+We assume our client can attend every meeting we'll need to hold. Our agile methodology requires us to show a prototype in order to gain feedback and ensure we're on the right track. Our project manager can strategically plan only the most necessary meetings taking place when we hit deliverables.
+
+Our last assumption is that the UI layer of the Automated Resource Planner can be built as planned from Figma. The UI is an core deliverable (D1) and issues with moving from the site to our IDE could extend out development period. In our first sprint the UI Designer & Lead Developer will set up the UI and plan the back-end around it.
 
 ### 3.5 Issues
-*Are there any pre-existing issues needing resolution during project execution.* 
 
 | ID | Issue | Effect | Action | Owner |
-| --- | --- | --- | --- | --- |
+| -- | ----- | ------ | ------ | ----- |
 | I1 | Assigning technicians to multiple adjacent rooms is a known coding challenge | If coded incorrectly, allocations break the vicinity rules (1.4) and ruins our claimed benefit (B2) | Research rooms on campus and study floor plans to ease implementation | Developers |
 | I2 | The team's familiarity with the language python varies and have no familiarity with the service used (Azure). | Development will be slow initially | Allow time in first few sprints for learning and experimentation | Project Manager & Developeers |
 | I3 | There's currently no timing for how long the current system takes | Our benefit (B1) Becomes intangible without it as we cant prove a 50% reduction in schedule processing time | Contact our client for how a timing of how long it currently takes or trial it ourselves and time it | Project Manager & Developers |
 
 
 ### 3.6 Dependencies
+
 #### Logical
 - Development of the systems UI cannot begin until UI Design has been finalised
 - Backend development cannot start until initial UI has been finished
