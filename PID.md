@@ -45,8 +45,8 @@
 | v0.46 | 15/12/26 | 3.5 Completed + Business Analysis recommended for 2.2 & feedback added for Gantt Chart | Kyran |
 | v0.47 | 15/12/26 | Completed the introduction to section 4 | Will |
 | v0.48 | 15/12/26 | 2.2 Completed, gannt chart updated| Morgan |
-| v0.49 | 15/12/26 | 3.4 completed some inconsistency across the PID corrected | Kyran |
-| v0.50 | 15/12/26 | Added ARP UI mock-up to Appendicies A | Kyran
+| v0.49 | 15/12/26 | 3.4 Corrected some inconsistencies across the PID | Kyran |
+| v0.50 | 15/12/26 | Added ARP UI mock-up to Appendicies A, Additions to glossary | Kyran |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -57,7 +57,7 @@
 | ------------------ | --- |
 | Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li></ul> |
 | Morgan Jones | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
-| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li> 6A Late Stage UI Design completed </li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3, 3.4 & 3.5 expanded and completed</li> </ul> |
+| Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li> 6A Late Stage UI Design completed </li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3, 3.4 & 3.5 expanded and completed</li> <li>Glossary</li> </ul> |
 | Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li> <li>Introduction to section 4</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
@@ -138,7 +138,7 @@ Short Term Objectives:
 We will use an agile oriented approach for ensuring the goals of this project are met on time and to a good standard of work. This method allows for regular checks with the client to make sure their requests are met.
 Using the scrum agile framework with sprints is a great way to ensure this.
 
-Regular and frequent communication with the client is vital to gain feedback on each iteration of the project. We aim to email the client regularly (weekly/biweekly, timescale to be determined within the next week) and try to have a meeting (online or in person) in necessary intervals to give comprehensive updates on progress and try to incorporate the client’s own ideas which they may have in relation to the work committed since the last update.
+Regular and frequent communication with the client is vital to gain feedback on each iteration of the project. We aim to email the client regularly biweekly, timescale to be determined within the next week) and try to have a meeting (online or in person) in necessary intervals to give comprehensive updates on progress and try to incorporate the client’s own ideas which they may have in relation to the work committed since the last update.
 
 Each member of the team will have their own specific roles for this project (Project Manager etc, for example). On top of this, the work for the project will by default be split for everyone to do as a collective. How much of this will depend on what other role specific tasks each person is undergoing at the time.
 
@@ -190,7 +190,8 @@ Option 2 is the best solution as it follows the clients requirements and it is f
 
 
 ### 2.3 Benefits, Costs and Constraints
-We have used two business analysis techniques here, the Cost-Benefit Analysis supported by a Benefits Dependency Network, applying them to our second option (2.2). We've went with this as it prevents us from claiming benefits we're possibly not responsible for by classifying each benefit as tangible or intangible. The Benefits Dependency Network is used to map each benefit to our business objective and the action taken to achieve that.
+
+We have used two business analysis techniques here, the Cost-Benefit Analysis supported by a Benefits Dependency Network, applying them to our second option (2.2). We've went with this as it prevents us from claiming benefits we can't evidence by classifying each benefit as tangible or intangible. The Benefits Dependency Network is used to map each benefit to our business objective and the action taken to achieve that.
 
 #### Benefits
 The following benefits addresses the weaknesses as per 2.1: The time and effort taken to manually allocate technicians and equipment, double booking of technicians and possible inefficient use. 
@@ -279,8 +280,10 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 | R2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
 | R3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers |
 | R4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
-| R5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Moderate | Medium | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
-| R6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
+| R5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
+| R6 | We fall behind due to team members having other commitments | Medium | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
+
+*Scales uses are low/medium/high and small/moderate/large*
 
 ### 3.4 Assumptions
 
@@ -378,3 +381,9 @@ The gannt chart shows the development timeline for the Automated Resource planni
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
 
 ### Appendix B – Glossary 
+1. ARP: Automated Resource Planner - Our project and application.
+2. CSV: Comma Separated Value - The file type we're working with that contains records.
+3. .ICS: A calendar file type that contains an event and its relevant information.
+4. CBA: Cost Benefit Analysis - A business analysis method used to classify benefits.
+5. POPIT -
+6. SWOT - 
