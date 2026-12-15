@@ -43,6 +43,7 @@
 | v0.44 | 15/12/26 | 3.2 Completed | Will |
 | v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
 | v0.46 | 15/12/26 | 3.5 Completed | Kyran |
+| v0.47 | 15/12/26 | Completed the introduction to section 4 | Will |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -54,7 +55,7 @@
 | Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li></ul> |
 | Morgan Jones | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
 | Kyran Boyce | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 & 3.5 expanded and completed</li> </ul> |
-| Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li></ul> |
+| Will Tuffrey | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li> <li>Introduction to section 4</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
 **Approvers (Accountable)**
@@ -316,7 +317,11 @@ IN PROGRESS - Kyran
 - If Microsoft services go down, users will not be able to accept invites to the calendars created by the system, and they will also not be able to look at previously created ones either
 
 ## 4 Communications and Stakeholders
-*List the channels of communication the project will be using, what they will be used for and who the intended audience will be.  List the people who will be affected by the work and/or benefits of the project. List anyone else who needs to be kept informed about aspects of the work.*
+
+We used email to contact the client with updates and queries, with a minimum gap of 2 weeks. Hazel Jordan is the main client we have contact with, however the product is intended for many staff at The University of the West of England. The aim of these emails as either read only updates or short conversations is to stop us as a team from making decisions at an early stage which the client doesn’t want in the final project, which we then must go back later and waste time fixing. 
+Every week we have an in-person meeting with our supervisor, as well as keeping her informed on our work. These meetings are helpful to make sure we are sticking to a good time schedule, sharing work properly and keeping our quality of work to a good standard.
+
+
 ### 4.1 Reporting
 A majority of the monitoring of the project will be done using GitHub's commit logs, as it makes it clear what changes were made, when changes were made, and by whom. Also removes the need to log changes externally, saving time and reducing risk of errors.
 
