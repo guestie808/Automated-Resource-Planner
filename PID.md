@@ -110,28 +110,28 @@
 ### 1.1 Purpose
 The purpose of this project is to develop an automated resource planner to improve and replace the current manual process of scheduling practical sessions. The new system will aim to reduce time and effort required for staff to organise sessions by automating the allocation of equipment and technicians using timetable data imported from CSV files.
 
-This new system will check the timetable data and match each practical session with the needed resources that is also based on availability, for example allocating the appropriate technician needed for the room as well as the auto-fill/sugguestions of eqiptment required and passing of additional infomation.
+This new system will check the timetable data and match each practical session with the needed resources that is also based on availability, for example allocating the appropriate technician needed for the room as well as the auto-fill/ suggestions of equipment required and passing of additional information.
 
 Another key feature is a way of managing and distributing any updates or relevant information to the technician, equipment and room calendars, such as technician availability.
 
 The system should also prioritise ease of use, providing a clear and straightforward interface that allows staff to import timetables, review generated schedules and manage resource allocations in a simple and accessible way for all staff members.
 
-Finally the project may include a system to avoid, scheduling conflicts, like rooms not having the right equipment or a technician not being able to set up the equipment due to not being given reasonable before and after sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system 
+Finally the project may include a system to avoid scheduling conflicts like rooms not having the right equipment or a technician not being able to set up the equipment due to not being given reasonable before and after sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system.
 
 ### 1.2 Aims & Objectives
 Long Term Aims:
-- To develop a fully functional & autonomous windows application capable of assigning vacant rooms and appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
+- To develop a fully functional & autonomous Windows application capable of assigning vacant rooms and appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
 - To implement direct integration for Microsoft azure systems. Allowing the automation of updates to student, technician and room timetables directly, further decreasing the manual intervention required.
 - To design the software with expansion in mind to allow adaptations in the future to support more departments across the university.
 
 Short Term Objectives:
-  - To create various draft designs to work out an appropriate Windows UI that'll be extremely user-friendly. Interviews with the client will be held to work out usability and efficiency.
-  - Developing a system that'll read CSV's with little to no error, using black & white box testing, extracting and sorting all the information regarding students, class dates and requirements.
-  - Coding an early build that could test the systems output using .ICS files , creating invites that will prove output functionality.
+- To create various draft designs to work out an appropriate Windows UI that'll be extremely user-friendly. Interviews with the client will be held to work out usability and efficiency.
+- Developing a system that'll read CSV's with little to no error, using black & white box testing, extracting and sorting all the information regarding students, class dates and requirements.
+- Coding an early build that could test the systems output using .ICS files, creating invites that will prove output functionality.
 
 ### 1.3 Approach
-We will use an Agile oriented approach for ensuring the goals of this project are met on time and to a good standard of work. This method allows for regular checks with the client to make sure their requests are met.
-Using the Scrum agile framework with sprints is a great way to ensure this.
+We will use an agile oriented approach for ensuring the goals of this project are met on time and to a good standard of work. This method allows for regular checks with the client to make sure their requests are met.
+Using the scrum agile framework with sprints is a great way to ensure this.
 
 Regular and frequent communication with the client is vital to gain feedback on each iteration of the project. We aim to email the client regularly (weekly/biweekly, timescale to be determined within the next week) and try to have a meeting (online or in person) in necessary intervals to give comprehensive updates on progress and try to incorporate the client’s own ideas which they may have in relation to the work committed since the last update.
 
@@ -152,7 +152,7 @@ Each member of the team will have their own specific roles for this project (Pro
 
 ## 2 Business Case
 ### 2.1 Background
-The Current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then must allocate equipment and technicians for each session one at a time. When this is complete, the staff making the timetable then distribute the timetabled sessions and their information to relevant students and teaching staff and assistants. There is ample evidence to support the time efficiency of this method is suboptimal and could be greatly benefited by a new approach.
+The current system for scheduling healthcare practical teaching sessions is done by staff manually importing timetable information using CSV files into Microsoft Outlook. The staff then must allocate equipment and technicians for each session one at a time. When this is complete, the staff making the timetable then distribute the timetabled sessions and their information to relevant students and teaching staff and assistants. There is ample evidence to support the time efficiency of this method is suboptimal and could be greatly benefited by a new approach.
 
 Below in the table, you will find a SWOT Analysis of the problem.
 
