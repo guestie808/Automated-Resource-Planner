@@ -42,7 +42,7 @@
 | v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
 | v0.44 | 15/12/26 | 3.2 Completed | Will |
 | v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
-| v0.46 | 15/12/26 | 3.5 Completed | Kyran |
+| v0.46 | 15/12/26 | 3.5 Completed + notes added | Kyran |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -121,7 +121,7 @@ Finally the project may include a system to avoid scheduling conflicts like room
 
 ### 1.2 Aims & Objectives
 Long Term Aims:
-- To develop a fully functional & autonomous Windows application capable of assigning vacant rooms and appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
+- To develop a fully functional & autonomous Windows application capable ***FIX THIS LINE*** appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
 - To implement direct integration for Microsoft azure systems. Allowing the automation of updates to student, technician and room timetables directly, further decreasing the manual intervention required.
 - To design the software with expansion in mind to allow adaptations in the future to support more departments across the university.
 
@@ -178,6 +178,8 @@ Option 2 could potentially  incorporate the weekly and monthly calendar layouts 
 
 Overall option 2 provides a better solution because it meets all the requirements directly rather than just improving the ease of use.
 
+## INCLUDE AND EXPLICITLY STATE A DO NOTHIING OPTION, use POPIT model
+
 ### 2.3 Benefits, Costs and Constraints
 We have used two business analysis techniques here, the Cost-Benefit Analysis supported by a Benefits Dependency Network, applying them to our second option (2.2). We've went with this as it prevents us from claiming benefits we're possibly not responsible for by classifying each benefit as tangible or intangible. The Benefits Dependency Network is used to map each benefit to our business objective and the action taken to achieve that.
 
@@ -193,27 +195,26 @@ The following benefits addresses the weaknesses as per 2.1: The time and effort 
 
 ##### Benefits Dependency Network: 
 
-Business Objective: ***NEEDS FILLING***
+Business Objective: To replace the current laborious scheduling system with our automated one to reduce time and calander conflicts.
 
 | Enabling Change | Business change | ID |
 | --- | --- | --- |
 | CSV import, display of courses and sessions, filtering by staff, session selection, invite creation & intuitive UI | Lecturers import the CSV and select and approve sessions in the ARP instead of searching through the sessions imported into outlook and creating invites | B1 |
-| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of quipment | B2 |
-| Scheduling error dections, technician timetable review | Staff are prevented from using busy technicians | B3 |
+| Automated technician assignment, equipment prefill and suggestions, extra information attachment, adjacent room sharing and 10 minute setup time | Staff confirm and correct if needed suggested matches instead of manually arranging technicians and lists of equipment | B2 |
+| Scheduling error detections, technician timetable review | Staff are prevented from using busy technicians | B3 |
 | Design for expansion | Other courses can adopt the system later on | B4 |
 
 #### Costs
 
 | Cost | Type | Estimate |
 | --- | --- | --- |
-| Development effort (Designing, coding, testing, debugging) | Tangible  (one-off) | ? person-hours | 18th jan - 22 march 
-| Documentations, user guides and demonstration | Tangible (one-off) | ? person-hours | 2 weeks
-| Test data and test environment (Sample CSVs, Dummy Azure accounts) | Tangible (one-off) | ? person-hours |
+| Development effort (Designing, coding, testing, debugging) | Tangible  (one-off) | 90 person-hours |
+| Documentations, user guides and demonstration | Tangible (one-off) | 20 person-hours | 
+| Test data and test environment (Sample CSVs, Dummy Azure accounts) | Tangible (one-off) | 10 person-hours |
 | Clients time for interviews & feedback meetings | Tangible (one-off) | 42 person-hours |
 | Hardware and software licences | Tangible (one-off) | £0. We're only using free tools and existing devices. Client is assumed to already have the required licences and dummy azure cloud is free for students |
 
-***'CALCULATE PERSON HOURS AFTER AGREEING 'WORKING WEEKS'^^^^***
-*Time estimates are based off of the assumption everyone puts in 2 hours a week. 'Person-hours' = hours worked x number of people*
+*Time estimates are based off of the assumption everyone puts in 2 hours a week. 'Person-hours' = hours worked x number of people x number of weeks*
 
 #### Constraints
 **Time**: 
@@ -268,20 +269,20 @@ Most of the deliverables will be lead by Will Tuffrey, as he will be the lead de
 | --- | --- | --- | --- | --- | --- |
 | R1 | Services that we use (eg Azure) have their support dropped or require money, breaking features in the ARP | Low | Moderate | Use widely supported services and include a basic ICS output function to add redundancy | Developers |
 | R2 | Widening the scope of the project deprives us of time to develop agreed on features | Low | Large | Completing things defined within the scope (3.1) before considering any extras as a team, also to be checked against the 21/04/2027 deadline | Project Manager |
-| R3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers
+| R3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers |
 | R4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete infomation | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
-| R5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
+| R5 | Infrequent contact with client and lack of feedback could lead to lackluster features and impact our agile methodology  | Moderate | Medium | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
 | R6 | We fall behind due to team members having other commitments | Moderate | Large | Weekly meetings and targets set in a gantt chart, focusing only on features included in the scope. | Project Manager |
 
 ### 3.4 Assumptions
 *What assumptions have been made during the planning of the project?* 
 
-IN PROGRESS - Kyran
-
+## DEVELOPING POINTS LATER
 - We can create a dummy azure cloud system that'll cooperate with our application as planned. This involves creating fake technician accounts with timetables that we can populate and update using our application.
 - There's also the assumption that some events in the CSV can be disregarded as they won't require technicians to be present
 - That all the staff are using Windows
 - The clients have the relevant licences to run the application
+- targets achievable
 - the page the ui was designed on will have a smooth transition
 
 ### 3.5 Issues
@@ -291,7 +292,7 @@ IN PROGRESS - Kyran
 | --- | --- | --- | --- | --- |
 | I1 | Assigning technicians to multiple adjacent rooms is a known coding challenge | If coded incorrectly, allocations break the vicinity rules (1.4) and ruins our claimed benefit (B2) | Research rooms on campus and study floor plans to ease implementation | Developers |
 | I2 | The team's familiarity with the language python varies and have no familiarity with the service used (Azure). | Development will be slow initially | Allow time in first few sprints for learning and experimentation | Project Manager & Developeers |
-| I3 | There's currently no timing for how long the current system takes | Our benefit (A1) Becomes intangible without it as we cant prove a 50% reduction in schedule processing time | Contact our client for how a timing of how long it currently takes or trial it ourselves and time it | Project Manager & Developers |
+| I3 | There's currently no timing for how long the current system takes | Our benefit (B1) Becomes intangible without it as we cant prove a 50% reduction in schedule processing time | Contact our client for how a timing of how long it currently takes or trial it ourselves and time it | Project Manager & Developers |
 
 
 ### 3.6 Dependencies
@@ -344,7 +345,9 @@ Team meetings will be held at the beginning of each week with our supervisor, di
 
 ![image](mdFileImages/ganttChart.png)
 
-The gannt chart shows the development timeline for the Automated Resource planning system. The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation, technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
+The gannt chart shows the development timeline for the Automated Resource planning system. The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation , technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
+
+## **The room allocation reference needs removing + i also believe we need to include deadline in gantt chart?. 18th jan - 22 march is the proposed new development window with that intial week being UI Dev, followed by a week of testing and two of docummentation? can be altered. - K^^**
 
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
 
