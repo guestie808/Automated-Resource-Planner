@@ -50,6 +50,7 @@
 | v0.50 | 15/12/26 | Added ARP UI mock-up to Appendicies A, Additions to glossary | Kyran |
 | v0.51 | 15/12/26 | 3.6 and 4.1 Tweaked. 3 Intro and 5 Completed | Tyler |
 | v0.52  | 15/12/26 | 2.2 Refined after feedback | Morgan |
+| v0.53 | 15/12/26 | 3 Intro Tweaked | Tyler |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -58,7 +59,7 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft team meeting</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li> <li>Online team meeting discussing final steps</li> <li>3.6 and 4.1 Tweaked. 3 Intro and 5 Completed</li></ul> |
+| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft team meeting</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li> <li>Online team meeting discussing final steps</li> <li>3.6 and 4.1 Tweaked. 3 Intro and 5 Completed</li> <li>3 Intro Tweaked</li></ul> |
 | Morgan Jones | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li> <li>3.1-3.6 initial draft team meeting</li></ul> |
 | Kyran Boyce | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li> 6A Late Stage UI Design completed </li> <li>3.1-3.6 initial draft team meeting</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>Online team meeting discussing final steps</li> <li>3.3, 3.4 & 3.5 expanded and completed</li> <li>Glossary</li> </ul> |
 | Will Tuffrey | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft team meeting</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>Online team meeting discussing final steps</li> <li>3.2</li> <li>Introduction to section 4</li></ul> |
@@ -191,7 +192,6 @@ This option would be to keep and maintain the current system being used by staff
 Evaluation
 Option 2 is the best solution as it follows the clients requirements and it is fully automated. We have evaluated this using the POPIT Model, unlike option 1 which improves how scheduling information is displayed, option 2 addresses all the wider problems of the current system. It reduces manual workload, improves resource utilization, minimise scheduling conflicts and provides a more consistent approach to the organisation of practical sessions. Therefore Option 2 is the best solution to go with because it addresses all the clients requirements across all five areas of the POPIT Model.
 
-
 ### 2.3 Benefits, Costs and Constraints
 
 We have used two business analysis techniques here, the Cost-Benefit Analysis supported by a Benefits Dependency Network, applying them to our second option (2.2). We've went with this as it prevents us from claiming benefits we can't evidence by classifying each benefit as tangible or intangible. The Benefits Dependency Network is used to map each benefit to our business objective and the action taken to achieve that.
@@ -207,7 +207,6 @@ The following benefits addresses the weaknesses as per 2.1: The time and effort 
 | B4 | Avoided Rework for expansion in the future: Other courses can adopt the system without reworking it | Intangible | Long Term | To be reviewed when the ARP's complete |
 
 ##### Benefits Dependency Network: 
-
 Business Objective: To replace the current laborious scheduling system with our automated one to reduce time and calander conflicts.
 
 | Enabling Change | Business change | ID |
@@ -244,7 +243,7 @@ Our Automated Resource Planner will take a CSV from the user, rejecting any alte
 
 When clicking on an individual event, the user will then be able to assign technicians/ equipment, and will also have the option to add any supporting documentation, along with any additional notes needed. They will be able to do this to as many events as they see fit, before then pressing export, and a Microsoft Events calendar being created, alongside invites for all relevant attendees, including staff, students, and technicians.
 
-When technicians receive their invite, they will be able to accept or deny, based on their availability, and then will have to contact the staff member that setup the schedule to then sort an alternative arrangement.
+Before the calendar is created and invites are sent, checks will be performed to ensure availability of both technicians and equipment for the given time slot. If not, the system will display an error explaining the circumstance, and the user will then be able to make changes/ contact necessary people to sort out a solution.
 
 ### 3.1 Inclusions and Exclusions
 Inclusions:
@@ -269,7 +268,6 @@ Exclusions:
 - Monitoring of student attendance
 
 ### 3.2 Deliverables
-
 Most of the deliverables will be lead by Will Tuffrey, as he will be the lead developer for the implementation stage of the project. The stage is taken from the appropreate part of the Gantt Chart (see section 6).
 
 | ID | Deliverable | Lead | Stage |
@@ -372,14 +370,11 @@ Moving forward, reflecting on progress made so far, as a team, we need to priori
 
 The gannt chart shows the development timeline for the Automated Resource planning system. The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation , technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
 
-## **The room allocation reference needs removing + i also believe we need to include deadline in gantt chart?. 18th jan - 22 march is the proposed new development window with that intial week being UI Dev, followed by a week of testing and two of docummentation? can be altered. - K^^**
-
 #### Automated Resource Planner UI mock-up
 
 1. This is the main screen you're greeted with in the Automated Resource Planner after importing the CSV. After processing has been complete all sessions are then grouped into their courses which can be searched through by course named or staff. <img width="2560" height="1440" alt="Main Menu v2" src="https://github.com/user-attachments/assets/882abdd6-76ee-42fa-878c-bb57dd0a04e2" />
 2. After selecting a course you're shown all the sessions it contains and are able to select what upcoming sessions you want to arrange. <img width="2560" height="1440" alt="Selection" src="https://github.com/user-attachments/assets/758990e9-7c18-42f9-809e-61e56f79ee9c" />
 3. Here is where the technician assignment and equipment prefill happens (D2 & D4). The equipment field is not final and will be changed to buttons. <img width="2560" height="1440" alt="Assignment" src="https://github.com/user-attachments/assets/17f61e53-33c8-4ea0-a4db-74208ce48952" />
-
 
 https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
 
