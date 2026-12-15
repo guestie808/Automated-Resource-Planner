@@ -40,6 +40,7 @@
 | v0.41 | 14/12/26 | 3.4 & 3.5 in progress | Kyran |
 | v0.42 | 14/12/26 | Description added for the gannt chart | Morgan |
 | v0.43 | 14/12/26 | 1.4 Expanded, 5 initial draft | Tyler |
+| v0.44 | 15/12/26 | 3.2 Deliverals written | Will |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -51,7 +52,7 @@
 | Tyler Guest        | <ul><li>1.1-1.3 draft</li> <li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li></ul> |
 | Morgan Jones       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li></ul> |
 | Kyran Boyce        | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li>Late Stage UI Design complete</li> <li>3.1-3.6 initial draft</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>3.3 expanded and completed</li> </ul> |
-| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li></ul> |
+| Will Tuffrey       | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>3.2</li></ul> |
 | Connor Bond-Webber | <ul><li>Initial interview questions written</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft</li></ul> |
 
 **Approvers (Accountable)**
@@ -248,14 +249,17 @@ Exclusions:
 - Monitoring of student attendance
 
 ### 3.2 Deliverables
-*How will the board know that the project has been completed successfully? What products or activities need to be delivered to achieve the project aim and objectives?* 
 
-*Don’t include management deliverables (e.g. PID, report, lessons learned, presentation, Gantt chart), focus on product deliverables. Remember your report must include a section on each deliverable, so don’t add too many.* 
+Most of the deliverables will be lead by Will Tuffrey, as he will be the lead developer for the implementation stage of the project. The stage is taken from the appropreate part of the Gantt Chart (see section 6).
+
 | Deliverable | Lead | Stage |
-| --- | --- | --- |
-| CSV importing | | |
-| Intuitive UI | | |
-| Automated allocation system | | |
+| ----------- | ---- | ----- |
+| Intuitive UI | Kyran Boyce | Create the System Interface |
+| Automated allocation system | Will Tuffrey | Design Database and System Structure |
+| Accurate CSV reading and extraction | Will Tuffrey | Develop CSV Import Functionality |
+| Flag undisputable double bookings | Will Tuffrey | Develop Conflict Detection and Emailing to Staff |
+| Be suitable to adaptable to other courses in the future | Will Tuffrey | Functional and Useability Testing |
+
 
 ### 3.3 Risks
 ***Completing text here later***
