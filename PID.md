@@ -44,6 +44,7 @@
 | v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
 | v0.46 | 15/12/26 | 3.5 Completed + notes added | Kyran |
 | v0.47 | 15/12/26 | Completed the introduction to section 4 | Will |
+| v0.48 | 15/12/26 | 2.2 Completed, gannt chart updated| Morgan |
 
 ## Document Particulars
 **Review & Sign-Off**
