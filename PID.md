@@ -370,6 +370,8 @@ Moving forward, reflecting on progress made so far, as a team, we need to priori
 #### Gantt Chart
 ![image](mdFileImages/ganttChart.png)
 
+(High Res: https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa)
+
 The gannt chart shows the development timeline for the Automated Resource planning system. The timeline starts from January and ends in may 2027. It outlines the main development tasks in order showing the estimated duration and scheduling of each task. It starts with the development of the system interface and database implementation. Once these are developed we will then focus on the implementation of the CSV import functionality and the validation of the timetables to ensure that the schedules can be imported and processed correctly. The next part includes developing the main features of the system which includes room allocation , technician allocation and availability checking. Once these are created the system will then be expanded on further to support generated schedules being sent through email and the conflict detection to allow staff to be notified when issues come up. Towards the end of the project testing will be carried out with functional and usability testing being carried out to identify any issues with the system. Then time has been allocated to carry out fixing bugs and improving any performance issues with the system before completing the final documentation. This gannt chart will help monitor progress and ensure that the features will be implemented on time for the project to be completed.
 
 #### Automated Resource Planner UI mock-up
@@ -377,8 +379,6 @@ The gannt chart shows the development timeline for the Automated Resource planni
 1. This is the main screen you're greeted with in the Automated Resource Planner after importing the CSV. After processing has been complete all sessions are then grouped into their courses which can be searched through by course named or staff. <img width="2560" height="1440" alt="Main Menu v2" src="https://github.com/user-attachments/assets/882abdd6-76ee-42fa-878c-bb57dd0a04e2" />
 2. After selecting a course you're shown all the sessions it contains and are able to select what upcoming sessions you want to arrange. <img width="2560" height="1440" alt="Selection" src="https://github.com/user-attachments/assets/758990e9-7c18-42f9-809e-61e56f79ee9c" />
 3. Here is where the technician assignment and equipment prefill happens (D2 & D4). The equipment field is not final and will be changed to buttons. <img width="2560" height="1440" alt="Assignment" src="https://github.com/user-attachments/assets/17f61e53-33c8-4ea0-a4db-74208ce48952" />
-
-https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
 
 ### Appendix B – Glossary 
 1. ARP: Automated Resource Planner - Our project and application.
