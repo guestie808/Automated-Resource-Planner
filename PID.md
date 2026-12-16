@@ -392,4 +392,4 @@ The Gannt chart also shows the development timeline for the Automated Resource p
 3. .ICS: A calendar file type that contains an event and its relevant information.
 4. CBA: Cost Benefit Analysis - A business analysis method used to classify benefits.
 5. POPIT - People, Organisation, Processes, Information Technology, A business analysis method used to justify options.
-6. SWOT - 
+6. SWOT - Strengths, Weaknesses, Opportunities, Threats
