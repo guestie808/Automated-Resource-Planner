@@ -53,7 +53,7 @@
 | v0.53 | 15/12/26 | 3 Intro Tweaked | Tyler |
 | v0.54 | 15/12/26 | Reworking in 2.1 | Will |
 | v0.55 | 16/12/26 | Added team communications to section 4 | Will |
-| v0.56 | 16/12/26 | Reworded above change | Will |
+| v0.56 | 16/12/26 | Final Pre-submission team meeting | Tyler, Morgan, Will |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -62,10 +62,10 @@
 
 | Name | Contribution |
 | ------------------ | --- |
-| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft team meeting</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li> <li>Online team meeting discussing final steps</li> <li>3.6 and 4.1 Tweaked. 3 Intro and 5 Completed</li> <li>3 Intro Tweaked</li></ul> |
-| Morgan Jones | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li> <li>3.1-3.6 initial draft team meeting</li></ul> |
-| Kyran Boyce | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li> 6A Late Stage UI Design completed </li> <li>3.1-3.6 initial draft team meeting</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>Online team meeting discussing final steps</li> <li>3.3, 3.4 & 3.5 expanded and completed</li> <li>Glossary</li> </ul> |
-| Will Tuffrey | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft team meeting</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>Online team meeting discussing final steps</li> <li>3.2</li> <li>Introduction to section 4</li></ul> |
+| Tyler Guest | <ul><li>Contact over email with client</li> <li>1.1-1.3 draft</li> <li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Interview transcript processed, summarised</li> <li>1.4 Completed and 2.3 Feedback</li> <li>2.1, 2.3 Tidied (section to be discussed)</li> <li>3.1-3.6 initial draft team meeting</li> <li>3.1, 4.1 Completed</li> <li>1.4 Expanded, 5 initial draft</li> <li>3.6 Completed, Tweaked 4.1</li> <li>Online team meeting discussing final steps</li> <li>3.6 and 4.1 Tweaked. 3 Intro and 5 Completed</li> <li>3 Intro Tweaked</li> <li>Final Pre-submission team meeting</li></ul> |
+| Morgan Jones | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li><li>creating the gannt chart and description</li> <li>2.2 draft and changes</li> <li>3.1-3.6 initial draft team meeting</li> <li>2.2 Refined after feedback</li> <li>Final Pre-submission team meeting</li></ul> |
+| Kyran Boyce | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>1.2 completed</li> <li> 6A Late Stage UI Design completed </li> <li>3.1-3.6 initial draft team meeting</li> <li>2.3 expanded and completed w/ 2 Business methods added</li> <li>Online team meeting discussing final steps</li> <li>3.3, 3.4 & 3.5 expanded and completed</li> <li>Glossary</li></ul> |
+| Will Tuffrey | <ul><li>Initial interview questions written team meeting</li> <li>Mock up designs created for interview</li> <li>Expanding 1.3 Approach</li> <li>3.1-3.6 initial draft team meeting</li> <li>2.1 SWOT Analysis</li> <li>4.2 Completed</li> <li>Online team meeting discussing final steps</li> <li>3.2</li> <li>Added team communications to section 4</li> <li>Final Pre-submission team meeting</li></ul> |
 | Connor Bond-Webber | <ul><li>Mock up designs created for interview</li> <li>Initial meeting with client</li> <li>Expanding 1.1 Purpose section</li> <li>2.1-2.3 Draft</li> <li>3.1-3.6 initial draft team meeting</li></ul> |
 
 **Approvers (Accountable)**
