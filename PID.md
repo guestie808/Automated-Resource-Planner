@@ -52,6 +52,7 @@
 | v0.52 | 15/12/26 | 2.2 Refined after feedback | Morgan |
 | v0.53 | 15/12/26 | 3 Intro Tweaked | Tyler |
 | v0.54 | 15/12/26 | Reworking in 2.1 | Will |
+| v0.55 | 16/12/26 | Added team communications to section 4 | Will |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -338,6 +339,7 @@ Our last assumption is that the UI layer of the Automated Resource Planner can b
 ## 4 Communications and Stakeholders
 We used email to contact the client with updates and queries, with a minimum gap of 2 weeks. Hazel Jordan is the main client we have contact with, however the product is intended for many staff at The University of the West of England. The aim of these emails as either read only updates or short conversations is to stop us as a team from making decisions at an early stage which the client doesn’t want in the final project, which we then must go back later and waste time fixing. 
 Every week we have an in-person meeting with our supervisor, as well as keeping her informed on our work. These meetings are helpful to make sure we are sticking to a good time schedule, sharing work properly and keeping our quality of work to a good standard.
+As a team, we regularly have meetings either in person in the library or over Discord. These usually take place once a week, with other communications about things after or in preparation for the meeting done over WhatsApp. These are almost always attended by the whole team. In these sessions we will highlight some things or improvements to be done to the work of others – peer review is important in this project as there are 5 of us working on it, and allocating sections to members of the team to either finish or make starts and drafts on.
 
 ### 4.1 Reporting
 A majority of the monitoring of the project will be done using GitHub's commit logs, as it makes it clear what changes were made, when changes were made, and by whom. Also removes the need to log changes externally, saving time and reducing risk of errors. There will be an imposed format for each commit so that version control is easy to maintain, and all changes made are tied correctly to each version, properly utilising GitHubs name and description sections when making commits to a repo.
