@@ -278,8 +278,8 @@ Most of the deliverables will be led by Will Tuffrey, as he will be the lead dev
 | D1 | Intuitive UI | Kyran Boyce | Create the System Interface |
 | D2 | Automated allocation system | Will Tuffrey | Design Database and System Structure |
 | D3 | Accurate CSV reading and extraction | Will Tuffrey | Develop CSV Import Functionality |
-| D4 | Flag undisputable double bookings | Will Tuffrey | Develop Conflict Detection and Emailing to Staff |
-| D5 | Be suitable to adaptable to other courses in the future | Will Tuffrey | Functional and Useability Testing |
+| D4 | Flag undisputable double-bookings | Will Tuffrey | Develop Conflict Detection and Emailing to Staff |
+| D5 | Be suitable for adaptation to other courses in the future | Will Tuffrey | Functional and Useability Testing |
 
 ### 3.3 Risks
 
