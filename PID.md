@@ -54,7 +54,7 @@
 | v0.54 | 15/12/26 | Reworking in 2.1 | Will |
 | v0.55 | 16/12/26 | Added team communications to section 4 | Will |
 | v0.56 | 16/12/26 | Final Pre-submission team meeting | Tyler, Morgan, Will |
-| v0.57 | 16/12/26 | Spelling and punctuation checks for secitons 1, 3, 4, and 5 | Will |
+| v0.57 | 16/12/26 | Full Read Grammar Check | Will, Tyler |
 
 ## Document Particulars
 **Review & Sign-Off**
