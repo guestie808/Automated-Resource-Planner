@@ -386,5 +386,5 @@ https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa
 2. CSV: Comma Separated Value - The file type we're working with that contains records.
 3. .ICS: A calendar file type that contains an event and its relevant information.
 4. CBA: Cost Benefit Analysis - A business analysis method used to classify benefits.
-5. POPIT -
+5. POPIT - People, Organisation, Processes, Information Technology, A business analysis method used to justify options.
 6. SWOT - 
