@@ -56,6 +56,7 @@
 | v0.56 | 16/12/26 | Final Pre-submission team meeting | Tyler, Morgan, Will, Kyran |
 | v0.57 | 16/12/26 | Full Read Grammar Check | Will, Tyler |
 | v0.58 | 16/12/26 | Updated Gantt chart Description | Morgan |
+| v0.59 | 17/12/26 | Updated 1.2  & added references | Kyran |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -131,15 +132,16 @@ The system should also prioritise ease of use, providing a clear and straightfor
 Finally, the project may include a system to avoid scheduling conflicts like rooms not having the right equipment or a technician not being able to set up the equipment due to not being given reasonable before and after sessions. This will help ensure the system produces reliable and accurate sessions, especially if multiple people are using this system.
 
 ### 1.2 Aims & Objectives
-Long Term Aims:
-- To develop a fully functional & autonomous Windows application capable ***FIX THIS LINE*** appropriate technicians with minimal manual intervention from the client when provided with a CSV file.
-- To implement direct integration for Microsoft azure systems. Allowing the automation of updates to student, technician and room timetables directly, further decreasing the manual intervention required.
-- To design the software with expansion in mind to allow adaptations in the future to support more departments across the university.
+#### Long Term Aims:
+- To develop a fully functional semi-automatic Windows application capable of assigning appropriate technicians and auto-filled or suggested equipment alongside additional information that needs to ne attacehed with minimal intervention from the client when provided with a CSV file.
+- To integrate directly with Microsoft azure systems so that invitations can be sent out to technicians and their availability can be retrieved reducing time and effort going back and fourth.
+- To design the software with expansion in mind so it can be more departments across the university in the future.
+- To significantly reduce the time clients spend organising practical lessons and to prevent scheduling conflicts.
 
 Short Term Objectives:
-- To create various draft designs to work out an appropriate Windows UI that'll be extremely user-friendly. Interviews with the client will be held to work out usability and efficiency.
-- Developing a system that'll read CSVs with little to no error, using black & white box testing, extracting and sorting all the information regarding students, class dates and requirements.
-- Coding an early build that could test the systems output using .ICS files, creating invites that will prove output functionality.
+- To create various draft designs to work out an appropriate Windows UI that'll be extremely user-friendly using interviews with the client to refine our final product.
+- To develop a system that'll flag invalid CSVs and read them with little to no error, using black & white box testing.
+- To code an early build that could test the systems output using .ICS files, creating invites that will prove output functionality.
 
 ### 1.3 Approach
 We will use an agile oriented approach for ensuring the goals of this project are met on time and to a good standard of work. This method allows for regular checks with the client to make sure their requests are met.
@@ -392,3 +394,9 @@ The Gannt chart shows the expected timeline of the project starting the PID and 
 4. CBA: Cost Benefit Analysis - A business analysis method used to classify benefits.
 5. POPIT - People, Organisation, Processes, Information Technology, A business analysis method used to justify options.
 6. SWOT - Strengths, Weaknesses, Opportunities, Threats
+
+### References
+
+1.
+2.  Paul, Debra Cadle, James. (2020). Business Analysis (4th Edition) - 9. Making the Business Case. BCS The Chartered Institute for IT. Retrieved from https://app.knovel.com/hotlink/pdf/rcid:kpBAE0002E/id:kt0132M147/business-analysis-4th/making-business-case
+3.  Paul, Debra Cadle, James. (2020). Business Analysis (4th Edition) - 14. Delivering the Business Solution. BCS The Chartered Institute for IT. Retrieved from https://app.knovel.com/hotlink/pdf/rcid:kpBAE0002E/id:kt0132M551/business-analysis-4th/delivering-business-solution
