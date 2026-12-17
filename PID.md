@@ -377,7 +377,8 @@ Moving forward, reflecting on progress made so far, as a team, we need to priori
 ### Appendix A – Related Documents 
 
 #### Gannt Chart
-![image](mdFileImages/ganttChart.png)
+<img width="1403" height="773" alt="image" src="https://github.com/user-attachments/assets/5e984dda-50cb-4cba-a356-22d58cb2f419" />
+
 
 (High Res: https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa)
 
