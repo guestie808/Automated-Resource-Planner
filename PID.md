@@ -57,6 +57,7 @@
 | v0.57 | 16/12/26 | Full Read Grammar Check | Will, Tyler |
 | v0.58 | 16/12/26 | Updated Gannt chart Description | Morgan |
 | v0.59 | 17/12/26 | Updated 1.2 & 3.3, added references | Kyran |
+| v0.60 | 17/12/26 | updated 2.2 and Gantt chart description updated
 
 ## Document Particulars
 **Review & Sign-Off**
