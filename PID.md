@@ -32,7 +32,7 @@
 | v0.24 | 29/11/26 | 2.1, 2.3 Tidied (section to be discussed) | Tyler |
 | v0.30 | 30/11/26 | 3.1-3.6 Initial draft team meeting | Tyler, Kyran, Morgan, Will, Connor |
 | v0.31 | 06/12/26 | 3.1, 4.1 Completed | Tyler |
-| v0.32 | 11/12/26 | Gantt chart draft completed (will be refined possibly using different tool), 2.2 Tidied| Morgan |
+| v0.32 | 11/12/26 | Gannt chart draft completed (will be refined possibly using different tool), 2.2 Tidied| Morgan |
 | v0.33 | 13/12/26 | 2.1 Background finished with addition of the SWOT Analysis | Will |
 | v0.34 | 14/12/26 | 2.3 Completed with business techniques, minor tweaks to 1.1, 1.4| Kyran |
 | v0.35 | 14/12/26 | 4.2 Completed | Will |
@@ -43,7 +43,7 @@
 | v0.43.1 | 15/12/26 | Online team meeting discussing final steps | Tyler, Kyran, Will |
 | v0.44 | 15/12/26 | 3.2 Completed | Will |
 | v0.45 | 15/12/26 | 3.6 Completed, Tweaked 4.1 | Tyler |
-| v0.46 | 15/12/26 | 3.5 Completed + Business Analysis recommended for 2.2 & feedback added for Gantt Chart | Kyran |
+| v0.46 | 15/12/26 | 3.5 Completed + Business Analysis recommended for 2.2 & feedback added for Gannt Chart | Kyran |
 | v0.47 | 15/12/26 | Completed the introduction to section 4 | Will |
 | v0.48 | 15/12/26 | 2.2 Completed, gannt chart updated| Morgan |
 | v0.49 | 15/12/26 | 3.4 Corrected some inconsistencies across the PID | Kyran |
@@ -55,7 +55,7 @@
 | v0.55 | 16/12/26 | Added team communications to section 4 | Will |
 | v0.56 | 16/12/26 | Final Pre-submission team meeting | Tyler, Morgan, Will, Kyran |
 | v0.57 | 16/12/26 | Full Read Grammar Check | Will, Tyler |
-| v0.58 | 16/12/26 | Updated Gantt chart Description | Morgan |
+| v0.58 | 16/12/26 | Updated Gannt chart Description | Morgan |
 | v0.59 | 17/12/26 | Updated 1.2  & added references | Kyran |
 
 ## Document Particulars
@@ -292,7 +292,7 @@ Most of the deliverables will be led by Will Tuffrey, as he will be the lead dev
 | R3 | The dummy Azure environment is a free student tier and may behave differently as we've had in mind and also to the university's paid tier meaning we're unable to fully test and calendar features may need tweaks. | Medium | Moderate | Set it up and research tier differences and feedback on the student tier. Also have .ics outputs ready if Azure proves difficult. | Developers |
 | R4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete information | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
 | R5 | Infrequent contact with client and lack of feedback could lead to lacklustre features and impact our agile methodology | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
-| R6 | We fall behind due to team members having other commitments | Medium | Large | Weekly meetings and targets set in a Gantt chart, focusing only on features included in the scope. | Project Manager |
+| R6 | We fall behind due to team members having other commitments | Medium | Large | Weekly meetings and targets set in a Gannt chart, focusing only on features included in the scope. | Project Manager |
 
 *Scales uses are low/medium/high and small/moderate/large*
 
@@ -303,7 +303,7 @@ Another assumption is that we can filter out some information from the CSV as th
 
 We've also assumed that the CSV we're using is true to what’s used currently and will stay consistent in the future. This matters because our entire import and validation system are designed around our sample CSV. Contact with the client regarding format stability can ensure our code won’t become redundant in the future.
 
-As per 2.3, we've assumed each team member can put in 2 hours of work per week which is important as our person-hour estimates rely on it. Everyone needs to agree on a meetup date per week and stick closely to the Gantt chart sprints (Appendix A).
+As per 2.3, we've assumed each team member can put in 2 hours of work per week which is important as our person-hour estimates rely on it. Everyone needs to agree on a meetup date per week and stick closely to the Gannt chart sprints (Appendix A).
 
 The assumptions been made that we can achieve the targets we've set for ourselves in the success criteria (1.4), this is essential as our benefits (B1 & B2) depend on them. As addressed in issues (I3) the project manager is going to get current timings, and the developers will compare with prototypes from early sprints.
 
@@ -374,7 +374,7 @@ Moving forward, reflecting on progress made so far, as a team, we need to priori
 ## 6 Appendices
 ### Appendix A – Related Documents 
 
-#### Gantt Chart
+#### Gannt Chart
 ![image](mdFileImages/ganttChart.png)
 
 (High Res: https://sharing.clickup.com/1500540000011004/g/h/1amqerur0qw-452/7fca1574dd7cafa)
