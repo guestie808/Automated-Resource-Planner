@@ -56,7 +56,7 @@
 | v0.56 | 16/12/26 | Final Pre-submission team meeting | Tyler, Morgan, Will, Kyran |
 | v0.57 | 16/12/26 | Full Read Grammar Check | Will, Tyler |
 | v0.58 | 16/12/26 | Updated Gannt chart Description | Morgan |
-| v0.59 | 17/12/26 | Updated 1.2  & added references | Kyran |
+| v0.59 | 17/12/26 | Updated 1.2 & 3.3, added references | Kyran |
 
 ## Document Particulars
 **Review & Sign-Off**
@@ -293,6 +293,7 @@ Most of the deliverables will be led by Will Tuffrey, as he will be the lead dev
 | R4 | The CSV we've received is different in format to the ones that'll be used by lecturers causing import errors and incomplete information | Low | Large | Confer with client and acquire more CSV's if needed. Alert the user when CSV imports are invalid (1.4) and test this using white & black box testing | Developers |
 | R5 | Infrequent contact with client and lack of feedback could lead to lacklustre features and impact our agile methodology | Medium | Moderate | Biweekly emails or meetings where we show the latest version, gaining feedback to sharpen features | Project Manager |
 | R6 | We fall behind due to team members having other commitments | Medium | Large | Weekly meetings and targets set in a Gannt chart, focusing only on features included in the scope. | Project Manager |
+| R7 | Confidential data regarding lessons, staff and equipment could be vulnerable or accidentally disclosed. | Low | Large | A breach of GDPR and parties involved have their information is compromised. | Encryption will be used where possible when data is being moved and all storage will be kept in the azure system in the users onedrive. | Developers |
 
 *Scales uses are low/medium/high and small/moderate/large*
 
